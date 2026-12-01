@@ -1,0 +1,5 @@
+/vendor/
+/storage/
+/.github/workflows/
+.env
+.DS_Store
