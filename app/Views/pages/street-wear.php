@@ -201,8 +201,8 @@
   <!-- Sticky Header -->
   <header id="main-header">
     <div class="container nav-container">
-      <a href="index.php" class="logo" id="header-logo">
-        HASSH<span>WEARS</span>
+      <a href="index.php" class="logo" id="header-logo" aria-label="Hassh Wears Home">
+        <img src="images/logo.svg" alt="Hassh Wears" class="logo-img">
       </a>
       <nav aria-label="Main Navigation">
         <ul class="nav-menu" id="nav-links">

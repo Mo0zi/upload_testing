@@ -6,7 +6,7 @@
 </head>
 <body class="smooth-scroll">
   <main class="section" style="padding-top:140px; min-height:70vh;"><div class="container" style="max-width:850px;">
-    <a class="logo" href="index.php">HASSH<span>WEARS</span></a>
+    <a class="logo" href="index.php" aria-label="Hassh Wears Home"><img src="images/logo.svg" alt="Hassh Wears" class="logo-img"></a>
     <h1 style="margin:45px 0 20px;">Terms of Service</h1>
     <p>RFQ submissions are requests for information and do not create a production agreement or guarantee pricing, availability, or delivery dates.</p>
     <h2 style="margin-top:30px;">Quotes and orders</h2><p>Final pricing, minimum order quantities, samples, timelines, specifications, and payment terms are confirmed in writing before production begins.</p>

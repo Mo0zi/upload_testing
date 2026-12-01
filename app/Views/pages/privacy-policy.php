@@ -6,7 +6,7 @@
 </head>
 <body class="smooth-scroll">
   <main class="section" style="padding-top:140px; min-height:70vh;"><div class="container" style="max-width:850px;">
-    <a class="logo" href="index.php">HASSH<span>WEARS</span></a>
+    <a class="logo" href="index.php" aria-label="Hassh Wears Home"><img src="images/logo.svg" alt="Hassh Wears" class="logo-img"></a>
     <h1 style="margin:45px 0 20px;">Privacy Policy</h1>
     <p>We use the information you submit through our RFQ form only to prepare and respond to your manufacturing enquiry.</p>
     <h2 style="margin-top:30px;">Information we collect</h2><p>Your name, email address, phone number, garment requirements, and quotation details.</p>

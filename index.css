@@ -121,12 +121,20 @@ header.scrolled {
 }
 
 .logo {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--font-display);
   font-weight: 900;
   font-size: 1.6rem;
   text-decoration: none;
   color: var(--text-primary);
   letter-spacing: -0.03em;
+}
+
+.logo-img {
+  height: 44px;
+  width: auto;
+  display: block;
 }
 
 .logo span {

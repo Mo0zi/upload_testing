@@ -98,12 +98,8 @@
     
     <!-- Logo Column -->
     <div class="footer-logo-col">
-      <a href="index.php">
-        <svg width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom: 10px;">
-           <path d="M4 22L12 4l8 18M12 4v18M8 14h8"/>
-        </svg>
-        <div style="font-size: 1.3rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;">HASSH</div>
-        <div style="font-size: 0.65rem; letter-spacing: 0.15em; margin-top: 4px;">WEARS</div>
+      <a href="index.php" aria-label="Hassh Wears Home">
+        <img src="images/logo.svg" alt="Hassh Wears" style="height: 68px; width: auto; display: block;">
       </a>
     </div>
 
