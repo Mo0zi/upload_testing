@@ -228,7 +228,7 @@
           <img src="images/order_trigger.jpg" alt="Hassh Wears garment manufacturing floor in Sialkot" loading="lazy">
           <div class="about-stat-box">
             <div>
-              <strong>1,000+</strong>
+              <strong>1000+</strong>
               <span>Brands Supplied</span>
             </div>
             <div>
@@ -595,11 +595,11 @@
     <section class="stats-band" aria-label="Manufacturing scale metrics">
       <div class="container stats-band-grid">
         <div class="stats-band-item">
-          <strong>5M+</strong>
+          <strong>1M+</strong>
           <span>Garments Produced</span>
         </div>
         <div class="stats-band-item">
-          <strong>14&ndash;21 Days</strong>
+          <strong>10&ndash;15 Days</strong>
           <span>Average Bulk Turnaround</span>
         </div>
         <div class="stats-band-item">
@@ -607,7 +607,7 @@
           <span>Global Brand Clients</span>
         </div>
         <div class="stats-band-item">
-          <strong>100 pcs</strong>
+          <strong>30 pcs</strong>
           <span>Standard Bulk MOQ</span>
         </div>
       </div>
@@ -637,8 +637,8 @@
             </div>
 
             <div class="form-group">
-              <label class="form-label" for="calc-quantity">Quantity (Minimum 10 pcs)</label>
-              <input type="number" class="form-control" id="calc-quantity" min="10" value="10">
+              <label class="form-label" for="calc-quantity">Quantity (Minimum 30 pcs)</label>
+              <input type="number" class="form-control" id="calc-quantity" min="30" value="30">
             </div>
 
             <div class="form-group">
@@ -659,7 +659,7 @@
             <div class="estimator-summary">
               <div class="estimator-row">
                 <span>Selected Run Size:</span>
-                <span class="estimator-value" id="est-moq">10 pcs</span>
+                <span class="estimator-value" id="est-moq">30 pcs</span>
               </div>
               <button type="button" class="btn btn-primary" style="width: 100%;" id="btn-apply-estimate">Apply Estimate to RFQ Form</button>
             </div>
@@ -719,7 +719,7 @@
               <span class="faq-icon" aria-hidden="true">-</span>
             </button>
             <div class="faq-answer">
-              <p>Our standard bulk MOQ is 100 pieces per style and color, with flexible trial runs starting from 10 pieces per style for select stock-fabric programs so startups can test collections before scaling.</p>
+              <p>Our standard bulk MOQ is 30 pieces per style and color, with flexible trial runs starting from 10 pieces per style for select stock-fabric programs so startups can test collections before scaling.</p>
             </div>
           </div>
 

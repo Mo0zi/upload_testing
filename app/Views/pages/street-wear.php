@@ -9,16 +9,16 @@ $categoryData = [
     'introDesc' => 'Boxy silhouettes, drop-shoulder fits, enzyme and acid washes, and heavyweight loopback fleece tailored to your label specs.',
     'subcategories' => [
         ['image' => 'images/cat_streetwear.png', 'alt' => 'Custom heavyweight streetwear hoodies', 'title' => 'Hoodies & Crewnecks', 'desc' => '380–500 GSM French terry and brushed fleece'],
-        ['image' => 'images/screenprinting.png', 'alt' => 'Oversized streetwear t-shirts', 'title' => 'Oversized Tees', 'desc' => '240–300 GSM combed cotton and vintage washes'],
-        ['image' => 'images/finishing.jpg', 'alt' => 'Cargo pants and heavyweight joggers', 'title' => 'Cargos & Sweatpants', 'desc' => 'Twill cargos, raw-hem sweats, and track pants'],
-        ['image' => 'images/embroidery.png', 'alt' => 'Varsity and bomber jackets', 'title' => 'Varsity & Outerwear', 'desc' => 'Wool-leather varsity, bombers, and denim jackets'],
+        ['image' => 'images/sw_oversized_tees.png', 'alt' => 'Oversized streetwear t-shirts', 'title' => 'Oversized Tees', 'desc' => '240–300 GSM combed cotton and vintage washes'],
+        ['image' => 'images/sw_cargos_sweatpants.png', 'alt' => 'Cargo pants and heavyweight joggers', 'title' => 'Cargos & Sweatpants', 'desc' => 'Twill cargos, raw-hem sweats, and track pants'],
+        ['image' => 'images/sw_varsity_outerwear.png', 'alt' => 'Varsity and bomber jackets', 'title' => 'Varsity & Outerwear', 'desc' => 'Wool-leather varsity, bombers, and denim jackets'],
     ],
     'sliderItems' => [
-        ['image' => 'images/cat_streetwear.png', 'title' => 'Boxy Zip Hoodie'],
-        ['image' => 'images/embroidery.png', 'title' => '3D Puff Fleece Hoodie'],
-        ['image' => 'images/printing.png', 'title' => 'Acid-Wash Drop Tee'],
-        ['image' => 'images/patternmaking.png', 'title' => 'Denim & Varsity Cut'],
-        ['image' => 'images/finishing.jpg', 'title' => 'Heavy Twill Cargo'],
+        ['image' => 'images/sw_boxy_zip_hoodie.png', 'title' => 'Boxy Zip Hoodie'],
+        ['image' => 'images/sw_puff_hoodie.png', 'title' => '3D Puff Fleece Hoodie'],
+        ['image' => 'images/sw_acid_wash_tee.png', 'title' => 'Acid-Wash Drop Tee'],
+        ['image' => 'images/sw_denim_varsity.png', 'title' => 'Denim & Varsity Cut'],
+        ['image' => 'images/sw_heavy_twill_cargo.png', 'title' => 'Heavy Twill Cargo'],
     ],
     'capabilities' => [
         [

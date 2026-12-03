@@ -8,10 +8,10 @@ $categoryData = [
     'introTitle' => 'Durable Custom Workwear Manufacturing',
     'introDesc' => 'Reinforced utility garments and corporate uniforms built from heavy poly-cotton twill, ripstop, and high-visibility safety fabrics.',
     'subcategories' => [
-        ['image' => 'images/cat_workwear.png', 'alt' => 'Corporate uniform shirts and polos', 'title' => 'Uniform Shirts & Polos', 'desc' => 'Heavy pique polos and crisp twill work shirts'],
-        ['image' => 'images/labeling.png', 'alt' => 'High-visibility safety jackets', 'title' => 'Hi-Vis Workwear', 'desc' => 'Fluorescent fabrics and reflective tape trims'],
-        ['image' => 'images/cutting.jpg', 'alt' => 'Reinforced cargo work trousers', 'title' => 'Cargo Work Trousers', 'desc' => 'Holster pockets, knee-pad slots, triple stitching'],
-        ['image' => 'images/finishing.jpg', 'alt' => 'Industrial coveralls and overalls', 'title' => 'Coveralls & Jackets', 'desc' => 'Full boiler suits, aprons, and cold-weather layers'],
+        ['image' => 'images/uniform_shirts.png', 'alt' => 'Corporate uniform shirts and polos', 'title' => 'Uniform Shirts & Polos', 'desc' => 'Heavy pique polos and crisp twill work shirts'],
+        ['image' => 'images/hivis_workwear.png', 'alt' => 'High-visibility safety jackets', 'title' => 'Hi-Vis Workwear', 'desc' => 'Fluorescent fabrics and reflective tape trims'],
+        ['image' => 'images/cargo_trousers.png', 'alt' => 'Reinforced cargo work trousers', 'title' => 'Cargo Work Trousers', 'desc' => 'Holster pockets, knee-pad slots, triple stitching'],
+        ['image' => 'images/coveralls_jackets.png', 'alt' => 'Industrial coveralls and overalls', 'title' => 'Coveralls & Jackets', 'desc' => 'Full boiler suits, aprons, and cold-weather layers'],
     ],
     'capabilities' => [
         [

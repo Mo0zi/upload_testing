@@ -8,10 +8,10 @@ $categoryData = [
     'introTitle' => 'Performance Sportswear Manufacturing',
     'introDesc' => 'Engineered activewear and team uniforms with moisture-wicking knits, flatlock seam construction, and fade-proof sublimation.',
     'subcategories' => [
-        ['image' => 'images/cat_sportswear.png', 'alt' => 'Sublimated team jerseys', 'title' => 'Team Jerseys', 'desc' => 'Breathable interlock and mesh performance knits'],
-        ['image' => 'images/printing.png', 'alt' => 'Training tops and tees', 'title' => 'Training Tops', 'desc' => 'Lightweight quick-dry athletic tees and tanks'],
-        ['image' => 'images/patternmaking.png', 'alt' => 'Compression leggings and shorts', 'title' => 'Leggings & Shorts', 'desc' => 'Four-way stretch nylon-spandex compression'],
-        ['image' => 'images/finishing.jpg', 'alt' => 'Athletic tracksuits', 'title' => 'Tracksuits & Warm-Ups', 'desc' => 'Zip jackets, training pants, and team sets'],
+        ['image' => 'images/team_jerseys.png', 'alt' => 'Sublimated team jerseys', 'title' => 'Team Jerseys', 'desc' => 'Breathable interlock and mesh performance knits'],
+        ['image' => 'images/training_tops.png', 'alt' => 'Training tops and tees', 'title' => 'Training Tops', 'desc' => 'Lightweight quick-dry athletic tees and tanks'],
+        ['image' => 'images/leggings_shorts.png', 'alt' => 'Compression leggings and shorts', 'title' => 'Leggings & Shorts', 'desc' => 'Four-way stretch nylon-spandex compression'],
+        ['image' => 'images/tracksuits_warmups.png', 'alt' => 'Athletic tracksuits', 'title' => 'Tracksuits & Warm-Ups', 'desc' => 'Zip jackets, training pants, and team sets'],
     ],
     'capabilities' => [
         [

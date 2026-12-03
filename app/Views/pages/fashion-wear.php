@@ -8,10 +8,10 @@ $categoryData = [
     'introTitle' => 'Custom Fashion Wear Manufacturing',
     'introDesc' => 'Structured tailoring, clean drape, and refined finishing for contemporary fashion labels, boutique collections, and private-label brands.',
     'subcategories' => [
-        ['image' => 'images/cat_fashionwear.png', 'alt' => 'Custom dresses and skirts', 'title' => 'Dresses & Skirts', 'desc' => 'Woven, satin, linen, and stretch silhouettes'],
-        ['image' => 'images/labeling.png', 'alt' => 'Blouses and knit tops', 'title' => 'Tops & Blouses', 'desc' => 'Button-downs, rib knits, and custom trims'],
-        ['image' => 'images/patternmaking.png', 'alt' => 'Matched co-ord sets', 'title' => 'Co-ord Sets', 'desc' => 'Color-matched two-piece resort and lounge sets'],
-        ['image' => 'images/finishing.jpg', 'alt' => 'Tailored blazers and trousers', 'title' => 'Tailored Outerwear', 'desc' => 'Blazers, trench coats, and wide-leg trousers'],
+        ['image' => 'images/fashion_tailored_set.png', 'alt' => 'Tailored vest, shirt, and wide-leg trousers', 'title' => 'Dresses & Skirts', 'desc' => 'Woven, satin, linen, and stretch silhouettes'],
+        ['image' => 'images/tops_blouses.png', 'alt' => 'Blouses and knit tops', 'title' => 'Tops & Blouses', 'desc' => 'Button-downs, rib knits, and custom trims'],
+        ['image' => 'images/coord_sets.png', 'alt' => 'Matched co-ord sets', 'title' => 'Co-ord Sets', 'desc' => 'Color-matched two-piece resort and lounge sets'],
+        ['image' => 'images/tailored_outerwear.png', 'alt' => 'Tailored blazers and trousers', 'title' => 'Tailored Outerwear', 'desc' => 'Blazers, trench coats, and wide-leg trousers'],
     ],
     'capabilities' => [
         [
