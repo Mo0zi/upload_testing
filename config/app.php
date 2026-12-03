@@ -8,13 +8,22 @@ if (is_file($envFile)) {
 }
 $env = static fn (string $key, string $default = ''): string => (string) ($_ENV[$key] ?? getenv($key) ?: $environment[$key] ?? $default);
 
-$defaultStoragePath = dirname(__DIR__) . '/storage';
-if (getenv('VERCEL') || !is_writable(dirname(__DIR__))) {
-    $defaultStoragePath = sys_get_temp_dir() . '/hassh-wears-storage';
-}
+$rootDir = dirname(__DIR__);
+$isVercel = (bool) getenv('VERCEL');
+$defaultStoragePath = ($isVercel || !is_writable($rootDir))
+    ? sys_get_temp_dir() . '/hassh-wears-storage'
+    : $rootDir . '/storage';
 
 return [
+    'is_vercel' => $isVercel,
     'storage_path' => $env('STORAGE_PATH', $defaultStoragePath),
+    'data_path' => $rootDir . '/data/site_content.json',
+    'images_dir' => $rootDir . '/images',
+    'admin' => [
+        'username' => $env('ADMIN_USERNAME', 'admin'),
+        'password' => $env('ADMIN_PASSWORD'),
+        'password_hash' => $env('ADMIN_PASSWORD_HASH'),
+    ],
     'mail' => [
         'enabled' => filter_var($env('MAIL_ENABLED', 'false'), FILTER_VALIDATE_BOOL),
         'host' => $env('MAIL_HOST', 'smtp.gmail.com'),

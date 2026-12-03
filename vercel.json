@@ -5,7 +5,7 @@
     }
   },
   "routes": [
-    { "src": "^/(index\\.css|app\\.js|robots\\.txt|sitemap\\.xml)$", "dest": "/$1" },
+    { "src": "^/(index\\.css|admin\\.css|app\\.js|robots\\.txt|sitemap\\.xml)$", "dest": "/$1" },
     { "src": "^/images/(.+)$", "dest": "/images/$1" },
     { "src": "/(.*)", "dest": "/api/index.php" }
   ]
