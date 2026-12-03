@@ -489,23 +489,23 @@
 
           <div class="process-card">
             <div class="process-thumb">
-              <img src="images/embroidery_print.jpg" alt="Garment printing and embroidery decoration" loading="lazy">
+              <img src="images/stitching2.jpg" alt="Cut and sew garment assembly line" loading="lazy">
               <span class="process-step-num">04</span>
             </div>
             <div class="process-body">
-              <h3>Print &amp; Embroidery</h3>
-              <p>In-house screen printing, sublimation, DTG, and multi-head embroidery with heat curing.</p>
+              <h3>Cut &amp; Sew Assembly</h3>
+              <p>Flatlock, overlock, coverstitch, and twin-needle reinforcement handled by dedicated line operators.</p>
             </div>
           </div>
 
           <div class="process-card">
             <div class="process-thumb">
-              <img src="images/stitching2.jpg" alt="Cut and sew garment assembly line" loading="lazy">
+              <img src="images/embroidery_print.jpg" alt="Garment printing and embroidery decoration" loading="lazy">
               <span class="process-step-num">05</span>
             </div>
             <div class="process-body">
-              <h3>Cut &amp; Sew Assembly</h3>
-              <p>Flatlock, overlock, coverstitch, and twin-needle reinforcement handled by dedicated line operators.</p>
+              <h3>Print &amp; Embroidery</h3>
+              <p>In-house screen printing, sublimation, DTG, and multi-head embroidery with heat curing.</p>
             </div>
           </div>
 
