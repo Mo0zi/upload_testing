@@ -1,10 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hasshwears.com/</loc></url>
-  <url><loc>https://hasshwears.com/street-wear.php</loc></url>
-  <url><loc>https://hasshwears.com/fashion-wear.php</loc></url>
-  <url><loc>https://hasshwears.com/sports-wear.php</loc></url>
-  <url><loc>https://hasshwears.com/work-wear.php</loc></url>
-  <url><loc>https://hasshwears.com/privacy-policy.php</loc></url>
-  <url><loc>https://hasshwears.com/terms-of-service.php</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hasshwears.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hasshwears.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hasshwears.com/" />
+  </url>
+  <url>
+    <loc>https://hasshwears.com/street-wear.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/sports-wear.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/activewear-gymwear.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/fightwear-mma.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/fashion-wear.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/work-wear.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/manufacturing-guide.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/de-hersteller.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hasshwears.com/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hasshwears.com/" />
+  </url>
+  <url>
+    <loc>https://hasshwears.com/privacy-policy.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://hasshwears.com/terms-of-service.php</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>

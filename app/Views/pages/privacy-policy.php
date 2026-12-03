@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy | Hassh Wears</title>
+  <meta name="description" content="Hassh Wears privacy policy detailing how RFQ contact and custom apparel manufacturing enquiry details are handled.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hasshwears.com/privacy-policy.php">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
 </head>

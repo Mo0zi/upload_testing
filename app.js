@@ -30,9 +30,22 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileToggle.focus();
       }
     });
+    document.addEventListener('click', event => {
+      if (
+        navLinks.classList.contains('is-open') &&
+        header &&
+        !header.contains(event.target)
+      ) {
+        closeNav();
+      }
+    });
+    window.matchMedia('(min-width: 961px)').addEventListener('change', event => {
+      if (event.matches) closeNav();
+    });
   }
 
   // Hero slider controls
+  const heroSlider = document.querySelector('.hero-slider');
   const slides = Array.from(document.querySelectorAll('.hero-slide'));
   const dots = Array.from(document.querySelectorAll('.hero-dot'));
   const prevSlideBtn = document.getElementById('hero-prev');
@@ -69,6 +82,26 @@ document.addEventListener('DOMContentLoaded', () => {
         startAutoplay();
       });
     });
+
+    if (heroSlider) {
+      let touchStartX = 0;
+      let touchStartY = 0;
+      heroSlider.addEventListener('touchstart', event => {
+        if (event.touches.length !== 1) return;
+        touchStartX = event.touches[0].clientX;
+        touchStartY = event.touches[0].clientY;
+      }, { passive: true });
+
+      heroSlider.addEventListener('touchend', event => {
+        if (event.changedTouches.length !== 1) return;
+        const dx = event.changedTouches[0].clientX - touchStartX;
+        const dy = event.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          showSlide(dx < 0 ? activeSlide + 1 : activeSlide - 1);
+          startAutoplay();
+        }
+      }, { passive: true });
+    }
 
     startAutoplay();
   }
@@ -152,9 +185,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const sliderPrev = document.getElementById('sliderPrev');
   const sliderNext = document.getElementById('sliderNext');
   if (scroller && sliderPrev && sliderNext) {
-    const step = 260;
-    sliderPrev.addEventListener('click', () => scroller.scrollBy({ left: -step, behavior: 'smooth' }));
-    sliderNext.addEventListener('click', () => scroller.scrollBy({ left: step, behavior: 'smooth' }));
+    const getStep = () => Math.max(200, Math.round(scroller.clientWidth * 0.75));
+    sliderPrev.addEventListener('click', () => scroller.scrollBy({ left: -getStep(), behavior: 'smooth' }));
+    sliderNext.addEventListener('click', () => scroller.scrollBy({ left: getStep(), behavior: 'smooth' }));
   }
 
   // Scroll-spy for home page anchor links
@@ -165,9 +198,10 @@ document.addEventListener('DOMContentLoaded', () => {
       .filter(item => item.target);
 
     const updateActiveNav = () => {
+      const offset = header ? header.offsetHeight + 44 : 120;
       let current = sections[0];
       for (const item of sections) {
-        if (item.target.getBoundingClientRect().top <= 140) {
+        if (item.target.getBoundingClientRect().top <= offset) {
           current = item;
         }
       }

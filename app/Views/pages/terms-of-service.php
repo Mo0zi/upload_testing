@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Service | Hassh Wears</title>
+  <meta name="description" content="Terms of service for Hassh Wears OEM and private label clothing manufacturing quotations and wholesale inquiries.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hasshwears.com/terms-of-service.php">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
 </head>

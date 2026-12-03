@@ -2,7 +2,9 @@
 $categoryData = [
     'slug' => 'work-wear',
     'title' => 'Work Wear',
-    'metaDescription' => 'Custom Work Wear Manufacturing at Hassh Wears. Cargo work trousers, hi-vis jackets, coveralls, mechanic overalls, and corporate uniforms.',
+    'h1' => 'Custom Workwear & Industrial Uniform Manufacturer',
+    'metaTitle' => 'Custom Workwear & Uniform Clothing Manufacturer Pakistan | Hassh Wears',
+    'metaDescription' => 'Industrial workwear and corporate uniform manufacturer in Pakistan producing reinforced cargo trousers, hi-vis jackets, coveralls, mechanic overalls, and uniform shirts.',
     'heroImage' => 'images/cat_workwear.png',
     'introKicker' => 'Industrial & Corporate Uniforms',
     'introTitle' => 'Durable Custom Workwear Manufacturing',
@@ -49,5 +51,9 @@ $categoryData = [
     'ctaTitle' => 'Need Reliable Uniforms for Your Workforce or Brand?',
     'ctaDesc' => 'Send your uniform specs for factory pricing and sample lead times.',
     'whatsappText' => "Hi, I'm interested in Work Wear manufacturing with Hassh Wears.",
+    'relatedLinks' => [
+        ['href' => 'sports-wear.php', 'label' => 'Custom Teamwear & Uniforms'],
+        ['href' => 'manufacturing-guide.php', 'label' => 'Sampling & Quality Control Process'],
+    ],
 ];
 require __DIR__ . '/../partials/category-page.php';

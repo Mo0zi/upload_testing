@@ -42,13 +42,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $path === '/rfq') {
     exit;
 }
 
+if ($_SERVER['REQUEST_METHOD'] === 'GET' && $path === '/index.php') {
+    header('Location: /', true, 301);
+    exit;
+}
+
 $pages = [
     '/' => 'home',
-    '/index.php' => 'home',
     '/fashion-wear.php' => 'fashion-wear',
     '/sports-wear.php' => 'sports-wear',
+    '/activewear-gymwear.php' => 'activewear-gymwear',
+    '/fightwear-mma.php' => 'fightwear-mma',
     '/street-wear.php' => 'street-wear',
     '/work-wear.php' => 'work-wear',
+    '/manufacturing-guide.php' => 'manufacturing-guide',
+    '/de-hersteller.php' => 'de-hersteller',
     '/privacy-policy.php' => 'privacy-policy',
     '/terms-of-service.php' => 'terms-of-service',
 ];
@@ -59,4 +67,5 @@ if (isset($pages[$path])) {
 }
 
 http_response_code(404);
-echo 'Page not found.';
+header('X-Robots-Tag: noindex, follow');
+echo '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Page Not Found | Hassh Wears</title><link rel="stylesheet" href="/index.css"></head><body><main class="section"><div class="container" style="text-align:center;padding:80px 20px;"><h1>404 &mdash; Page Not Found</h1><p style="margin:16px 0 24px;">The page you requested could not be found.</p><a href="/" class="btn btn-primary">Return to Hassh Wears Home</a></div></main></body></html>';

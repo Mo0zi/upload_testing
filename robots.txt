@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+
+# Disallow internal form endpoint
+Disallow: /rfq
+
 Sitemap: https://hasshwears.com/sitemap.xml

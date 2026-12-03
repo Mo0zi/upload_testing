@@ -1,7 +1,7 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand-col">
-      <a href="index.php" class="footer-brand-link" aria-label="Hassh Wears Home">
+      <a href="/" class="footer-brand-link" aria-label="Hassh Wears Home">
         <img src="images/logo.svg" alt="Hassh Wears" class="footer-logo-img">
         <span class="footer-brand-name">HASSH WEARS</span>
       </a>
@@ -28,20 +28,23 @@
       <h4>Categories</h4>
       <ul>
         <li><a href="street-wear.php">Street Wear</a></li>
+        <li><a href="sports-wear.php">Sports Wear &amp; Teamwear</a></li>
+        <li><a href="activewear-gymwear.php">Activewear &amp; Gym Wear</a></li>
+        <li><a href="fightwear-mma.php">Fightwear &amp; MMA</a></li>
         <li><a href="fashion-wear.php">Fashion Wear</a></li>
-        <li><a href="sports-wear.php">Sports Wear</a></li>
         <li><a href="work-wear.php">Work Wear</a></li>
       </ul>
     </div>
 
     <div class="footer-col">
-      <h4>Company</h4>
+      <h4>Company &amp; Guides</h4>
       <ul>
-        <li><a href="index.php#about">About Us</a></li>
-        <li><a href="index.php#services">Customization</a></li>
-        <li><a href="index.php#process">Production Process</a></li>
-        <li><a href="index.php#fabrics">Fabric Library</a></li>
-        <li><a href="index.php#rfq">Request A Quote</a></li>
+        <li><a href="manufacturing-guide.php">Manufacturing &amp; GSM Guide</a></li>
+        <li><a href="/#services">Customization &amp; Labels</a></li>
+        <li><a href="/#process">Production Process</a></li>
+        <li><a href="/#reviews">Client Reviews</a></li>
+        <li><a href="/#rfq">Request A Quote</a></li>
+        <li><a href="de-hersteller.php" hreflang="de">Bekleidungshersteller (DE)</a></li>
       </ul>
     </div>
 
@@ -70,7 +73,7 @@
       <div class="footer-legal-links">
         <a href="privacy-policy.php">Privacy Policy</a>
         <a href="terms-of-service.php">Terms Of Service</a>
-        <a href="index.php#faq">FAQ</a>
+        <a href="/#faq">FAQ</a>
       </div>
     </div>
   </div>

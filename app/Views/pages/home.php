@@ -4,17 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Hassh Wears | OEM &amp; Private Label Apparel Manufacturer in Sialkot</title>
-  <meta name="description" content="Hassh Wears is an OEM and private label clothing manufacturer in Sialkot, Pakistan producing custom streetwear, fashion wear, sportswear, and workwear for global brands.">
-  <meta name="robots" content="index, follow">
+  <title>Custom &amp; Private Label Clothing Manufacturer Pakistan | Hassh Wears</title>
+  <meta name="description" content="Hassh Wears is a cut and sew custom clothing and private label apparel manufacturer in Sialkot, Pakistan. Low MOQ production for US, UK &amp; EU brands.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
 
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hassh Wears">
   <meta property="og:url" content="https://hasshwears.com/">
-  <meta property="og:title" content="Hassh Wears | OEM &amp; Private Label Apparel Manufacturer">
-  <meta property="og:description" content="Custom streetwear, fashion wear, sportswear, and workwear manufactured in Sialkot, Pakistan with low MOQs and worldwide shipping.">
+  <meta property="og:title" content="Custom &amp; Private Label Clothing Manufacturer Pakistan | Hassh Wears">
+  <meta property="og:description" content="OEM &amp; cut and sew garment factory in Sialkot, Pakistan producing custom streetwear, sportswear, gym wear, fightwear, and workwear with low MOQs.">
   <meta property="og:image" content="https://hasshwears.com/images/cat_streetwear.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Custom &amp; Private Label Clothing Manufacturer Pakistan | Hassh Wears">
+  <meta name="twitter:description" content="Cut and sew OEM &amp; private label apparel manufacturer in Sialkot, Pakistan for streetwear, sportswear, gym wear, fightwear &amp; workwear.">
+  <meta name="twitter:image" content="https://hasshwears.com/images/cat_streetwear.png">
   <meta name="google-site-verification" content="35prNkPyF78oWivRJtRWPLqUvDKV8KqBThQBHhaRxtI" />
   <link rel="canonical" href="https://hasshwears.com/">
+  <link rel="alternate" hreflang="en" href="https://hasshwears.com/">
+  <link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php">
+  <link rel="alternate" hreflang="x-default" href="https://hasshwears.com/">
+  <link rel="preload" as="image" href="images/stitching2.jpg">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
 
@@ -23,11 +32,27 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://hasshwears.com/#website",
+        "name": "Hassh Wears",
+        "url": "https://hasshwears.com/"
+      },
+      {
         "@type": "Organization",
         "@id": "https://hasshwears.com/#organization",
         "name": "Hassh Wears",
         "url": "https://hasshwears.com/",
         "logo": "https://hasshwears.com/images/logo.svg",
+        "knowsAbout": [
+          "Custom clothing manufacturing",
+          "Private label apparel manufacturing",
+          "Cut and sew garment production",
+          "Streetwear manufacturing",
+          "Sublimation sportswear manufacturing",
+          "Activewear and gym wear manufacturing",
+          "Fightwear and MMA apparel manufacturing",
+          "Industrial workwear manufacturing"
+        ],
         "sameAs": [
           "https://www.linkedin.com/company/102901404",
           "https://www.instagram.com/hassh_wears/",
@@ -38,17 +63,57 @@
       {
         "@type": "LocalBusiness",
         "@id": "https://hasshwears.com/#localbusiness",
-        "name": "Hassh Wears Factory",
+        "name": "Hassh Wears — Custom Clothing & Sportswear Manufacturer Sialkot",
         "image": "https://hasshwears.com/images/stitching2.jpg",
+        "url": "https://hasshwears.com/",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Shah street moh nasir road",
+          "streetAddress": "Shah Street, Mohalla Nasir Road",
           "addressLocality": "Sialkot",
           "addressRegion": "Punjab",
           "postalCode": "51310",
           "addressCountry": "PK"
         },
-        "telephone": "+923480074374"
+        "areaServed": ["US", "GB", "DE", "EU", "CA", "AU", "AE"],
+        "telephone": "+923480074374",
+        "email": "hasshwears@gmail.com"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is your minimum order quantity (MOQ) for custom clothing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our standard bulk MOQ is 30 pieces per style and color, with low-MOQ small-batch trial runs starting from 10 pieces per style on select stock-fabric programs so startups and independent brands can launch before scaling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide pre-production samples before bulk manufacturing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Pre-production samples ship within 7 to 10 days after your tech pack and fabric GSM are confirmed so you verify fit, stitching, embroidery, and screen printing before bulk cutting begins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What fabric options and custom branding do you offer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We mill 380 to 500 GSM heavyweight fleece, 180 to 280 GSM combed and GOTS organic cotton jersey, 4-way stretch nylon-spandex, and poly-cotton twills, paired with custom woven neck labels, embroidery, sublimation, screen printing, and branded polybag packaging."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is your clothing factory located, and do you ship to the US, UK, and Europe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our garment manufacturing facility is located in Sialkot, Pakistan. We manufacture and ship door-to-door via DHL, FedEx, air cargo, and sea freight to US, UK, German, European, Canadian, Australian, and UAE brands."
+            }
+          }
+        ]
       }
     ]
   }
@@ -79,12 +144,12 @@
           <div class="container">
             <div class="hero-layout">
               <div class="hero-content">
-                <span class="hero-eyebrow">Custom Streetwear &amp; Fleece</span>
-                <h1>OEM &amp; Private Label Apparel Manufacturer</h1>
-                <p>Cut-and-sew production in Sialkot for heavyweight hoodies, oversized tees, cargos, and outerwear tailored to your brand specs.</p>
+                <span class="hero-eyebrow">OEM &amp; Cut-and-Sew Garment Factory</span>
+                <h1>Custom &amp; Private Label Clothing Manufacturer in Pakistan</h1>
+                <p>Low-MOQ cut-and-sew production in Sialkot for global startups and independent brands &mdash; custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.</p>
                 <div class="hero-cta-group">
                   <a href="#rfq" class="btn btn-primary" id="btn-hero-rfq">Get A Quote</a>
-                  <a href="street-wear.php" class="btn btn-outline-light">Explore Streetwear</a>
+                  <a href="manufacturing-guide.php" class="btn btn-outline-light">Manufacturing Guide</a>
                 </div>
               </div>
 
@@ -123,9 +188,9 @@
           <div class="container">
             <div class="hero-layout">
               <div class="hero-content">
-                <span class="hero-eyebrow">Sportswear &amp; Teamwear</span>
-                <h1>Custom Sportswear &amp; Activewear Manufacturer</h1>
-                <p>Performance-driven team jerseys, compression leggings, gym shorts, and tracksuits with full sublimation and flatlock seams.</p>
+                <span class="hero-eyebrow">Sportswear, Gym Wear &amp; Fightwear</span>
+                <h2>Custom Sportswear &amp; Activewear Manufacturer</h2>
+                <p>Performance-driven sublimated team uniforms, compression leggings, gym wear, MMA shorts, and rash guards stitched with 4-needle flatlock seams.</p>
                 <div class="hero-cta-group">
                   <a href="#rfq" class="btn btn-primary">Request Sample Run</a>
                   <a href="sports-wear.php" class="btn btn-outline-light">Explore Sportswear</a>
@@ -168,8 +233,8 @@
             <div class="hero-layout">
               <div class="hero-content">
                 <span class="hero-eyebrow">Fashion &amp; Utility Workwear</span>
-                <h1>Tailored Collections &amp; Industrial Uniforms</h1>
-                <p>Structured fashion co-ords, blazers, reinforced cargo trousers, and corporate uniforms built from certified textiles.</p>
+                <h2>Tailored Collections &amp; Industrial Uniforms</h2>
+                <p>Structured fashion co-ords, blazers, reinforced cargo trousers, and corporate uniforms built from certified textiles for US, UK &amp; European brands.</p>
                 <div class="hero-cta-group">
                   <a href="#process" class="btn btn-primary">See Production Process</a>
                   <a href="work-wear.php" class="btn btn-outline-light">Explore Workwear</a>
@@ -241,12 +306,12 @@
 
         <div class="about-copy">
           <span class="section-kicker">Who We Are &mdash; Hassh Wears</span>
-          <h2>Sialkot Apparel Manufacturing &amp; Global Export</h2>
+          <h2>Cut &amp; Sew Garment Manufacturer in Sialkot, Pakistan</h2>
           <p>
-            Hassh Wears manufactures custom garments for independent labels, sportswear teams, and wholesale buyers from our facility in Sialkot, Pakistan. Every stage &mdash; from fabric sourcing and pattern grading to embroidery, printing, and final packing &mdash; is managed in-house.
+            Hassh Wears is a full-service OEM clothing manufacturer and private label apparel factory in Sialkot, Pakistan. As a dedicated clothing manufacturing partner for startups, independent labels, sports clubs, and wholesale buyers in the US, UK, and Europe, we manage every stage in-house &mdash; from textile sourcing and pattern grading to embroidery, screen printing, woven labels, and custom packaging.
           </p>
           <p>
-            Whether you are sampling a capsule drop or scaling a recurring seasonal program, our production team matches your GSM, fit chart, and wash tolerances before bulk cutting begins.
+            Whether you need small-batch clothing production starting from 10&ndash;30 pieces or scaled factory runs, our team validates your GSM, fit tolerances, and pre-production sample before bulk cutting begins. New to launching a line? Read our <a href="manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">Apparel Manufacturing &amp; GSM Guide</a> or view our <a href="de-hersteller.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">German Bekleidungshersteller overview</a>.
           </p>
 
           <ul class="check-list">
@@ -279,18 +344,51 @@
         <div class="section-header section-header--center">
           <span class="section-kicker">Explore Our Product Range</span>
           <h2>Core Manufacturing Categories</h2>
-          <p>Four dedicated production lines engineered for streetwear labels, fashion houses, athletic teams, and industrial buyers.</p>
+          <p>Six specialized cut-and-sew production lines engineered for streetwear labels, activewear brands, combat sports, athletic clubs, fashion houses, and industrial buyers.</p>
         </div>
 
         <div class="categories-grid">
           <a href="street-wear.php" class="category-card" id="cat-streetwear">
             <div class="category-card-media">
-              <img src="images/cat_streetwear.png" alt="Custom streetwear hoodies and oversized tees" loading="lazy">
+              <img src="images/cat_streetwear.png" alt="Custom streetwear hoodies and oversized tees manufacturer" loading="lazy">
             </div>
             <div class="category-card-body">
               <h3>Street Wear</h3>
-              <p>Heavyweight hoodies, oversized tees, French terry joggers, cargo pants, and varsity jackets.</p>
+              <p>Heavyweight fleece hoodies, oversized tees, French terry joggers, cargo pants, tracksuits, and varsity jackets.</p>
               <span class="category-link">View Street Wear &rarr;</span>
+            </div>
+          </a>
+
+          <a href="sports-wear.php" class="category-card" id="cat-sportswear">
+            <div class="category-card-media">
+              <img src="images/cat_sportswear.png" alt="Custom sportswear and sublimated team uniform manufacturer Sialkot" loading="lazy">
+            </div>
+            <div class="category-card-body">
+              <h3>Sports Wear &amp; Teamwear</h3>
+              <p>Sublimated football kits, basketball, cricket, baseball &amp; hockey uniforms, cycling wear, and running apparel.</p>
+              <span class="category-link">View Sports Wear &rarr;</span>
+            </div>
+          </a>
+
+          <a href="activewear-gymwear.php" class="category-card" id="cat-activewear">
+            <div class="category-card-media">
+              <img src="images/leggings_shorts.png" alt="Private label gym wear, leggings, sports bras and activewear manufacturer" loading="lazy">
+            </div>
+            <div class="category-card-body">
+              <h3>Activewear &amp; Gym Wear</h3>
+              <p>Private label leggings, seamless sports bras, compression wear, yoga sets, gym shorts, and fitness apparel.</p>
+              <span class="category-link">View Activewear &rarr;</span>
+            </div>
+          </a>
+
+          <a href="fightwear-mma.php" class="category-card" id="cat-fightwear">
+            <div class="category-card-media">
+              <img src="images/training_tops.png" alt="Custom fightwear, MMA shorts, rash guards and BJJ clothing manufacturer" loading="lazy">
+            </div>
+            <div class="category-card-body">
+              <h3>Fightwear &amp; MMA</h3>
+              <p>Custom MMA shorts, grappling &amp; kickboxing shorts, compression rash guards, boxing trunks, and BJJ uniforms.</p>
+              <span class="category-link">View Fightwear &rarr;</span>
             </div>
           </a>
 
@@ -305,20 +403,9 @@
             </div>
           </a>
 
-          <a href="sports-wear.php" class="category-card" id="cat-sportswear">
-            <div class="category-card-media">
-              <img src="images/cat_sportswear.png" alt="Custom performance sportswear and team uniforms" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Sports Wear</h3>
-              <p>Sublimated jerseys, compression tights, gym shorts, sports bras, tracksuits, and training tops.</p>
-              <span class="category-link">View Sports Wear &rarr;</span>
-            </div>
-          </a>
-
           <a href="work-wear.php" class="category-card" id="cat-workwear">
             <div class="category-card-media">
-              <img src="images/cat_workwear.png" alt="Custom industrial workwear and uniforms" loading="lazy">
+              <img src="images/cat_workwear.png" alt="Custom industrial workwear and reinforced trousers manufacturer" loading="lazy">
             </div>
             <div class="category-card-body">
               <h3>Work Wear</h3>
@@ -546,48 +633,84 @@
       </div>
     </section>
 
-    <!-- Fabric Library -->
-    <section class="section section-alt" id="fabrics">
+    <!-- Client Video Reviews -->
+    <section class="section section-alt" id="reviews">
       <div class="container">
         <div class="section-header section-header--center">
-          <span class="section-kicker">Material Specifications</span>
-          <h2>Fabric Library</h2>
-          <p>Standard milled stocks available immediately alongside custom yarn blends and Pantone-matched dye lots.</p>
+          <span class="section-kicker">Client Reviews</span>
+          <h2>Trusted by Global Apparel Brands</h2>
+          <p>Real video feedback from partner brands sharing their experience with our sampling, stitching quality, and bulk delivery.</p>
         </div>
 
-        <div class="fabrics-grid">
-          <div class="fabric-card">
-            <span class="fabric-weight">380 &ndash; 500 GSM</span>
-            <h3>Heavyweight Loopback &amp; Brushed Fleece</h3>
-            <p>Engineered for boxy hoodies, crewnecks, and structured sweatpants with low shrinkage and clean print surface.</p>
-            <dl class="fabric-specs">
-              <div><dt>Composition</dt><dd>100% Cotton / 80-20 CVC</dd></div>
-              <div><dt>Finishes</dt><dd>Enzyme, Acid, Vintage Wash</dd></div>
-              <div><dt>Primary Use</dt><dd>Hoodies, Sweatpants</dd></div>
-            </dl>
-          </div>
+        <div class="reviews-grid">
+          <article class="review-frame review-frame--crimson">
+            <div class="review-frame-head">
+              <span class="review-badge">Review 01</span>
+              <span class="review-tag">Verified Client</span>
+            </div>
+            <div class="review-video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/-9EIQ7JDTL8?rel=0"
+                title="Hassh Wears client video review 1"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+            <div class="review-frame-foot">
+              <div>
+                <h3>Custom Apparel Feedback</h3>
+                <p>Sample accuracy &amp; garment finish</p>
+              </div>
+              <a href="https://youtube.com/shorts/-9EIQ7JDTL8?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 1 on YouTube">YouTube &nearr;</a>
+            </div>
+          </article>
 
-          <div class="fabric-card">
-            <span class="fabric-weight">180 &ndash; 280 GSM</span>
-            <h3>Combed &amp; Organic Cotton Jersey</h3>
-            <p>Compact-spun ring cotton with smooth handfeel for oversized streetwear tees, fashion tops, and polos.</p>
-            <dl class="fabric-specs">
-              <div><dt>Composition</dt><dd>100% Combed / GOTS Organic</dd></div>
-              <div><dt>Knits</dt><dd>Single Jersey, Pique, Interlock</dd></div>
-              <div><dt>Primary Use</dt><dd>Tees, Polos, Loungewear</dd></div>
-            </dl>
-          </div>
+          <article class="review-frame review-frame--studio">
+            <div class="review-frame-head">
+              <span class="review-badge"><span class="review-dot" aria-hidden="true"></span>Review 02</span>
+              <span class="review-tag">Verified Client</span>
+            </div>
+            <div class="review-video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/dDgdQR6euZs?rel=0"
+                title="Hassh Wears client video review 2"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+            <div class="review-frame-foot">
+              <div>
+                <h3>Production &amp; Fit Review</h3>
+                <p>Cut-and-sew consistency at scale</p>
+              </div>
+              <a href="https://youtube.com/shorts/dDgdQR6euZs?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 2 on YouTube">YouTube &nearr;</a>
+            </div>
+          </article>
 
-          <div class="fabric-card">
-            <span class="fabric-weight">220 &ndash; 320 GSM</span>
-            <h3>Performance Nylon &amp; Poly-Spandex</h3>
-            <p>Four-way stretch recovery, moisture wicking, and abrasion resistance for activewear and industrial workwear.</p>
-            <dl class="fabric-specs">
-              <div><dt>Composition</dt><dd>Nylon/Elastane &amp; Poly Twill</dd></div>
-              <div><dt>Properties</dt><dd>4-Way Stretch, Quick-Dry</dd></div>
-              <div><dt>Primary Use</dt><dd>Leggings, Jerseys, Cargos</dd></div>
-            </dl>
-          </div>
+          <article class="review-frame review-frame--editorial">
+            <div class="review-frame-head">
+              <span class="review-badge">Review 03</span>
+              <span class="review-tag">Verified Client</span>
+            </div>
+            <div class="review-video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/mMjVwkF_wGI?rel=0"
+                title="Hassh Wears client video review 3"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+            <div class="review-frame-foot">
+              <div>
+                <h3>Brand Delivery Testimonial</h3>
+                <p>Packaging, branding &amp; dispatch</p>
+              </div>
+              <a href="https://youtube.com/shorts/mMjVwkF_wGI?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 3 on YouTube">YouTube &nearr;</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -746,11 +869,21 @@
 
           <div class="faq-item">
             <button type="button" class="faq-question" aria-expanded="false">
-              <h3>Where are you located, and do you ship worldwide?</h3>
+              <h3>What is the difference between private label and cut &amp; sew custom manufacturing?</h3>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
-              <p>Our factory is in Sialkot, Pakistan. We deliver door-to-door worldwide via DHL, FedEx, air cargo, and sea freight to the USA, UK, Canada, Europe, Australia, and the Middle East.</p>
+              <p>Private label manufacturing lets you brand our proven ready-to-customize silhouettes with your logo, woven neck labels, embroidery, and custom packaging. Cut and sew manufacturing builds completely bespoke patterns, fits, and trim specs from scratch. Compare both models in our <a href="manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;">Clothing Manufacturing Guide</a>.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <h3>Where are you located, and do you ship to US, UK, and European brands?</h3>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our garment factory is in Sialkot, Pakistan. We supply and ship door-to-door via DHL, FedEx, air cargo, and sea freight to US, UK, German, European, Canadian, Australian, and UAE brands.</p>
             </div>
           </div>
         </div>

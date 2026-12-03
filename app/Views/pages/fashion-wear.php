@@ -2,7 +2,9 @@
 $categoryData = [
     'slug' => 'fashion-wear',
     'title' => 'Fashion Wear',
-    'metaDescription' => 'Custom Fashion Wear Manufacturing at Hassh Wears. Blazers, co-ord sets, dresses, knit tops, and tailored trousers.',
+    'h1' => 'Custom Fashion Wear & Tailored Apparel Manufacturer',
+    'metaTitle' => 'Custom Fashion Wear & Private Label Apparel Manufacturer | Hassh Wears',
+    'metaDescription' => 'Cut and sew fashion wear manufacturer in Pakistan producing tailored blazers, co-ord sets, dresses, knit tops, and wide-leg trousers for boutique and independent clothing brands.',
     'heroImage' => 'images/cat_fashionwear.png',
     'introKicker' => 'Contemporary Apparel',
     'introTitle' => 'Custom Fashion Wear Manufacturing',
@@ -49,5 +51,9 @@ $categoryData = [
     'ctaTitle' => 'Ready to Develop Your Fashion Line?',
     'ctaDesc' => 'Send your tech pack or style references for pricing within 12 hours.',
     'whatsappText' => "Hi, I'm interested in Fashion Wear manufacturing with Hassh Wears.",
+    'relatedLinks' => [
+        ['href' => 'street-wear.php', 'label' => 'Custom Streetwear & Fleece'],
+        ['href' => 'manufacturing-guide.php', 'label' => 'Private Label vs Cut & Sew Guide'],
+    ],
 ];
 require __DIR__ . '/../partials/category-page.php';

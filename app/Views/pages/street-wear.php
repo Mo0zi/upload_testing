@@ -2,11 +2,13 @@
 $categoryData = [
     'slug' => 'street-wear',
     'title' => 'Street Wear',
-    'metaDescription' => 'Custom Street Wear Manufacturing at Hassh Wears. Heavyweight hoodies, oversized tees, joggers, cargos, and varsity jackets.',
+    'h1' => 'Custom & Private Label Streetwear Manufacturer',
+    'metaTitle' => 'Custom Streetwear & Heavyweight Hoodie Manufacturer Pakistan | Hassh Wears',
+    'metaDescription' => 'Hassh Wears is a custom streetwear manufacturer in Pakistan producing heavyweight hoodies, oversized t-shirts, sweatshirts, joggers, cargo pants, and private label tracksuits.',
     'heroImage' => 'images/cat_streetwear.png',
-    'introKicker' => 'Streetwear Production',
-    'introTitle' => 'Custom Streetwear & Heavyweight Fleece',
-    'introDesc' => 'Boxy silhouettes, drop-shoulder fits, enzyme and acid washes, and heavyweight loopback fleece tailored to your label specs.',
+    'introKicker' => 'Streetwear Clothing Factory &bull; Sialkot, Pakistan',
+    'introTitle' => 'Cut & Sew Heavyweight Fleece & Streetwear Production',
+    'introDesc' => 'Boxy silhouettes, drop-shoulder fits, enzyme and acid washes, 380–500 GSM heavyweight fleece hoodies, oversized tees, joggers, and custom tracksuits tailored for streetwear brands.',
     'subcategories' => [
         ['image' => 'images/cat_streetwear.png', 'alt' => 'Custom heavyweight streetwear hoodies', 'title' => 'Hoodies & Crewnecks', 'desc' => '380–500 GSM French terry and brushed fleece'],
         ['image' => 'images/sw_oversized_tees.png', 'alt' => 'Oversized streetwear t-shirts', 'title' => 'Oversized Tees', 'desc' => '240–300 GSM combed cotton and vintage washes'],
@@ -54,7 +56,12 @@ $categoryData = [
         ['question' => 'Do you offer private label tags and polybags?', 'answer' => 'Yes. We produce custom woven neck labels, care tags, hang tags, and frosted or recyclable branded polybags.'],
     ],
     'ctaTitle' => 'Ready to Launch Your Streetwear Collection?',
-    'ctaDesc' => 'Send your tech pack or sketches for a factory quote within 12 hours.',
+    'ctaDesc' => 'Send your tech pack or sketches for custom hoodies, oversized tees, or tracksuits and get pricing within 12 hours.',
     'whatsappText' => "Hi, I'm interested in Street Wear manufacturing with Hassh Wears.",
+    'relatedLinks' => [
+        ['href' => 'manufacturing-guide.php', 'label' => 'Best GSM for Heavyweight Hoodies Guide'],
+        ['href' => 'activewear-gymwear.php', 'label' => 'Activewear & Gym Wear Manufacturing'],
+        ['href' => 'sports-wear.php', 'label' => 'Sublimated Sportswear & Teamwear'],
+    ],
 ];
 require __DIR__ . '/../partials/category-page.php';

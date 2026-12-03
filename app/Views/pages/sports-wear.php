@@ -2,16 +2,18 @@
 $categoryData = [
     'slug' => 'sports-wear',
     'title' => 'Sports Wear',
-    'metaDescription' => 'Custom Sports Wear Manufacturing at Hassh Wears. Sublimated team jerseys, compression tights, gym leggings, shorts, and tracksuits.',
+    'h1' => 'Custom Sportswear & Team Uniform Manufacturer in Sialkot',
+    'metaTitle' => 'Sportswear & Sublimation Team Uniform Manufacturer Pakistan | Hassh Wears',
+    'metaDescription' => 'Sportswear manufacturer in Sialkot, Pakistan producing custom sublimated football kits, soccer, basketball, cricket, baseball, hockey uniforms, cycling wear, and team tracksuits.',
     'heroImage' => 'images/cat_sportswear.png',
-    'introKicker' => 'Athletic & Teamwear',
-    'introTitle' => 'Performance Sportswear Manufacturing',
-    'introDesc' => 'Engineered activewear and team uniforms with moisture-wicking knits, flatlock seam construction, and fade-proof sublimation.',
+    'introKicker' => 'Sportswear Factory Sialkot &bull; Athletic & Teamwear',
+    'introTitle' => 'Sublimation Sportswear & Custom Team Uniform Manufacturing',
+    'introDesc' => 'Private label sportswear, club football kits, basketball, cricket, baseball & hockey uniforms, cycling wear, and running apparel engineered with moisture-wicking knits and fade-proof sublimation.',
     'subcategories' => [
-        ['image' => 'images/team_jerseys.png', 'alt' => 'Sublimated team jerseys', 'title' => 'Team Jerseys', 'desc' => 'Breathable interlock and mesh performance knits'],
-        ['image' => 'images/training_tops.png', 'alt' => 'Training tops and tees', 'title' => 'Training Tops', 'desc' => 'Lightweight quick-dry athletic tees and tanks'],
-        ['image' => 'images/leggings_shorts.png', 'alt' => 'Compression leggings and shorts', 'title' => 'Leggings & Shorts', 'desc' => 'Four-way stretch nylon-spandex compression'],
-        ['image' => 'images/tracksuits_warmups.png', 'alt' => 'Athletic tracksuits', 'title' => 'Tracksuits & Warm-Ups', 'desc' => 'Zip jackets, training pants, and team sets'],
+        ['image' => 'images/team_jerseys.png', 'alt' => 'Custom sublimated football kits and soccer uniforms', 'title' => 'Team Jerseys & Kits', 'desc' => 'Football, soccer, basketball, cricket, baseball & hockey uniforms'],
+        ['image' => 'images/training_tops.png', 'alt' => 'Custom athletic training tops, cycling wear and running apparel', 'title' => 'Training, Cycling & Running', 'desc' => 'Quick-dry training tees, cycling jerseys & running apparel'],
+        ['image' => 'images/leggings_shorts.png', 'alt' => 'Compression shorts and athletic team bottoms', 'title' => 'Compression & Shorts', 'desc' => 'Four-way stretch nylon-spandex team compression & shorts'],
+        ['image' => 'images/tracksuits_warmups.png', 'alt' => 'Custom club tracksuits and warm-up sets', 'title' => 'Tracksuits & Warm-Ups', 'desc' => 'Club zip jackets, warm-up pants & team travel sets'],
     ],
     'capabilities' => [
         [
@@ -46,8 +48,13 @@ $categoryData = [
         ['question' => 'What fabrics do you use for gym leggings and sports bras?', 'answer' => 'We use 240–320 GSM nylon-spandex and polyester-elastane blends tested for opacity, stretch recovery, and sweat wicking.'],
         ['question' => 'Do you offer private label gym wear packaging?', 'answer' => 'Yes, including heat-seal care labels (tagless inside necks), silicone hang tags, and custom polybags.'],
     ],
-    'ctaTitle' => 'Ready to Produce Your Activewear or Team Kits?',
-    'ctaDesc' => 'Request fabric swatches, sample pricing, or a bulk production quote.',
+    'ctaTitle' => 'Ready to Produce Your Team Kits or Sportswear Line?',
+    'ctaDesc' => 'Request fabric swatches, custom sublimation jersey pricing, or a bulk club quote.',
     'whatsappText' => "Hi, I'm interested in Sports Wear manufacturing with Hassh Wears.",
+    'relatedLinks' => [
+        ['href' => 'activewear-gymwear.php', 'label' => 'Activewear & Gym Wear Manufacturer'],
+        ['href' => 'fightwear-mma.php', 'label' => 'Fightwear, MMA & Boxing Apparel'],
+        ['href' => 'manufacturing-guide.php', 'label' => 'How Custom Sports Uniforms Are Made'],
+    ],
 ];
 require __DIR__ . '/../partials/category-page.php';
