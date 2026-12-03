@@ -13,6 +13,7 @@
   <meta property="og:title" content="Hassh Wears | OEM &amp; Private Label Apparel Manufacturer">
   <meta property="og:description" content="Custom streetwear, fashion wear, sportswear, and workwear manufactured in Sialkot, Pakistan with low MOQs and worldwide shipping.">
   <meta property="og:image" content="https://hasshwears.com/images/cat_streetwear.png">
+  <meta name="google-site-verification" content="35prNkPyF78oWivRJtRWPLqUvDKV8KqBThQBHhaRxtI" />
   <link rel="canonical" href="https://hasshwears.com/">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
