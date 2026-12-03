@@ -26,15 +26,9 @@ if (is_file($vendor)) {
 }
 
 $config = require __DIR__ . '/config/app.php';
-$rfqRepository = new App\Models\RfqRepository($config['storage_path']);
-$contentRepository = new App\Models\SiteContentRepository(
-    $config['data_path'],
-    $config['storage_path'],
-    __DIR__ . '/config/default_content.php',
-    $config['images_dir']
-);
+$repository = new App\Models\RfqRepository($config['storage_path']);
 $mailer = new App\Services\RfqMailer($config['mail']);
-$controller = new App\Controllers\PageController($rfqRepository, $mailer, $contentRepository);
+$controller = new App\Controllers\PageController($repository, $mailer);
 
 $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/');
 $scriptDirectory = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '')), '/');
@@ -42,13 +36,6 @@ if ($scriptDirectory !== '' && $scriptDirectory !== '/' && str_starts_with($path
     $path = substr($path, strlen($scriptDirectory)) ?: '/';
 }
 $path = '/' . ltrim($path, '/');
-$path = rtrim($path, '/') ?: '/';
-
-if ($path === '/admin' || str_starts_with($path, '/admin/')) {
-    $adminController = new App\Controllers\AdminController($rfqRepository, $contentRepository, $config);
-    $adminController->handle($path);
-    exit;
-}
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $path === '/rfq') {
     $controller->submitRfq();
@@ -62,7 +49,6 @@ $pages = [
     '/sports-wear.php' => 'sports-wear',
     '/street-wear.php' => 'street-wear',
     '/work-wear.php' => 'work-wear',
-    '/category.php' => 'category',
     '/privacy-policy.php' => 'privacy-policy',
     '/terms-of-service.php' => 'terms-of-service',
 ];
@@ -70,15 +56,6 @@ $pages = [
 if (isset($pages[$path])) {
     $controller->show($pages[$path]);
     exit;
-}
-
-if (str_ends_with($path, '.php')) {
-    $slug = substr($path, 1, -4);
-    if ($contentRepository->findCategory($slug) !== null) {
-        $_GET['slug'] = $slug;
-        $controller->show('category');
-        exit;
-    }
 }
 
 http_response_code(404);

@@ -1,16 +1,9 @@
-<?php
-declare(strict_types=1);
-$content = $content ?? [];
-$site = $content['site'] ?? [];
-$doc = $content['legal']['privacy-policy'] ?? ['title' => 'Privacy Policy', 'intro' => '', 'sections' => []];
-$esc = static fn (mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= $esc($doc['title'] ?? 'Privacy Policy') ?> | <?= $esc($site['brand_name'] ?? 'Hassh Wears') ?></title>
+  <title>Privacy Policy | Hassh Wears</title>
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
 </head>
@@ -24,12 +17,14 @@ $esc = static fn (mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES,
 
   <main id="main-content" class="section">
     <div class="container legal-doc">
-      <h1><?= $esc($doc['title'] ?? 'Privacy Policy') ?></h1>
-      <p><?= $esc($doc['intro'] ?? '') ?></p>
-      <?php foreach ($doc['sections'] ?? [] as $section): ?>
-        <h2><?= $esc($section['heading'] ?? '') ?></h2>
-        <p><?= $esc($section['body'] ?? '') ?></p>
-      <?php endforeach; ?>
+      <h1>Privacy Policy</h1>
+      <p>We use the information you submit through our RFQ form only to prepare and respond to your manufacturing enquiry.</p>
+      <h2>Information we collect</h2>
+      <p>Your name, email address, phone number, garment requirements, and quotation details.</p>
+      <h2>How we use it</h2>
+      <p>To contact you about your RFQ, prepare a quote, and provide customer support. We do not sell your personal information.</p>
+      <h2>Contact</h2>
+      <p>For privacy questions, email <a href="mailto:hasshwears@gmail.com">hasshwears@gmail.com</a>.</p>
     </div>
   </main>
 

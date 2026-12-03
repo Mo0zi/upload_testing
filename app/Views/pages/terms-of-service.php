@@ -1,16 +1,9 @@
-<?php
-declare(strict_types=1);
-$content = $content ?? [];
-$site = $content['site'] ?? [];
-$doc = $content['legal']['terms-of-service'] ?? ['title' => 'Terms of Service', 'intro' => '', 'sections' => []];
-$esc = static fn (mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= $esc($doc['title'] ?? 'Terms of Service') ?> | <?= $esc($site['brand_name'] ?? 'Hassh Wears') ?></title>
+  <title>Terms of Service | Hassh Wears</title>
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
 </head>
@@ -24,12 +17,12 @@ $esc = static fn (mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES,
 
   <main id="main-content" class="section">
     <div class="container legal-doc">
-      <h1><?= $esc($doc['title'] ?? 'Terms of Service') ?></h1>
-      <p><?= $esc($doc['intro'] ?? '') ?></p>
-      <?php foreach ($doc['sections'] ?? [] as $section): ?>
-        <h2><?= $esc($section['heading'] ?? '') ?></h2>
-        <p><?= $esc($section['body'] ?? '') ?></p>
-      <?php endforeach; ?>
+      <h1>Terms of Service</h1>
+      <p>RFQ submissions are requests for information and do not create a production agreement or guarantee pricing, availability, or delivery dates.</p>
+      <h2>Quotes and orders</h2>
+      <p>Final pricing, minimum order quantities, samples, timelines, specifications, and payment terms are confirmed in writing before production begins.</p>
+      <h2>Contact</h2>
+      <p>For questions, email <a href="mailto:hasshwears@gmail.com">hasshwears@gmail.com</a>.</p>
     </div>
   </main>
 
