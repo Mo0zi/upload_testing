@@ -7,8 +7,9 @@
   <meta name="description" content="Terms of service for Hassh Wears OEM and private label clothing manufacturing quotations and wholesale inquiries.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://hasshwears.com/terms-of-service.php">
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+  <link rel="stylesheet" href="/index.css">
+  <?php include __DIR__ . '/../partials/theme-vars.php'; ?>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>

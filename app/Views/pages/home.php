@@ -1,11 +1,25 @@
+<?php
+$site = $site ?? [];
+$hCfg = $site['home'] ?? [];
+$bCfg = $site['brand'] ?? [];
+$cCfg = $site['categories'] ?? [];
+$hEsc = static fn (mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
+$coreSlugs = ['street-wear', 'sports-wear', 'activewear-gymwear', 'fightwear-mma', 'fashion-wear', 'work-wear'];
+$catLink = static fn (string $slug): string => in_array($slug, $coreSlugs, true) ? '/' . $slug . '.php' : '/category/' . $slug;
+$waDigits = preg_replace('/[^0-9]/', '', (string) ($bCfg['whatsapp_number'] ?? '923480074374'));
+$slides = $hCfg['hero_slides'] ?? [];
+$s0 = $slides[0] ?? ['eyebrow' => 'Sialkot, Pakistan • Cut-and-Sew Garment Factory', 'title' => 'OEM Clothing & Private Label Apparel Manufacturer', 'description' => 'Factory-direct OEM clothing manufacturing and low-MOQ cut-and-sew production in Sialkot for global startups and independent brands — custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.', 'bg_image' => 'images/stitching2.jpg', 'cta_text' => 'Get A Quote', 'cta_href' => '#rfq'];
+$s1 = $slides[1] ?? ['eyebrow' => 'Sportswear, Gym Wear & Fightwear', 'title' => 'Custom Sportswear & Activewear Manufacturer', 'description' => 'Performance-driven sublimated team uniforms, compression leggings, gym wear, MMA shorts, and rash guards stitched with 4-needle flatlock seams.', 'bg_image' => 'images/sourcing.jpg', 'cta_text' => 'Explore Sportswear', 'cta_href' => 'sports-wear.php'];
+$s2 = $slides[2] ?? ['eyebrow' => 'Fashion & Utility Workwear', 'title' => 'Tailored Collections & Industrial Uniforms', 'description' => 'Structured fashion co-ords, blazers, reinforced cargo trousers, and corporate uniforms built from certified textiles for US, UK & European brands.', 'bg_image' => 'images/cutting.jpg', 'cta_text' => 'Explore Workwear', 'cta_href' => 'work-wear.php'];
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>OEM Clothing &amp; Private Label Apparel Manufacturer | Hassh Wears</title>
-  <meta name="description" content="Hassh Wears is an OEM clothing manufacturer and cut-and-sew apparel factory in Sialkot, Pakistan. Low-MOQ private label production for US, UK &amp; EU brands.">
+  <title><?= $hEsc($hCfg['meta_title'] ?? 'OEM Clothing & Private Label Apparel Manufacturer | Hassh Wears') ?></title>
+  <meta name="description" content="<?= $hEsc($hCfg['meta_description'] ?? 'Hassh Wears is an OEM clothing manufacturer and cut-and-sew apparel factory in Sialkot, Pakistan. Low-MOQ private label production for US, UK & EU brands.') ?>">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
   <meta property="og:type" content="website">
@@ -21,8 +35,9 @@
   <meta name="google-site-verification" content="35prNkPyF78oWivRJtRWPLqUvDKV8KqBThQBHhaRxtI" />
   <link rel="canonical" href="https://hasshwears.com/">
   <link rel="preload" as="image" href="images/stitching2.jpg">
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+  <link rel="stylesheet" href="/index.css">
+  <?php include __DIR__ . '/../partials/theme-vars.php'; ?>
 
   <script type="application/ld+json">
   {
@@ -136,17 +151,17 @@
     <!-- Hero Slider (ZainFit-inspired 2-column showcase) -->
     <section class="hero-slider" id="hero" aria-label="Featured manufacturing capabilities">
       <div class="hero-slides">
-        <div class="hero-slide is-active" style="background-image: url('images/stitching2.jpg');">
+        <div class="hero-slide is-active" style="background-image: url('<?= $hEsc($s0['bg_image']) ?>');">
           <div class="hero-slide-accent" aria-hidden="true"></div>
           <div class="container">
             <div class="hero-layout">
               <div class="hero-content">
-                <span class="hero-eyebrow">Sialkot, Pakistan &bull; Cut-and-Sew Garment Factory</span>
-                <h1>OEM Clothing &amp; Private Label Apparel Manufacturer</h1>
-                <p>Factory-direct OEM clothing manufacturing and low-MOQ cut-and-sew production in Sialkot for global startups and independent brands &mdash; custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.</p>
+                <span class="hero-eyebrow"><?= $hEsc($s0['eyebrow']) ?></span>
+                <h1><?= $hEsc($s0['title']) ?></h1>
+                <p><?= $hEsc($s0['description']) ?></p>
                 <div class="hero-cta-group">
-                  <a href="#rfq" class="btn btn-primary" id="btn-hero-rfq">Get A Quote</a>
-                  <a href="manufacturing-guide.php" class="btn btn-outline-light">Manufacturing Guide</a>
+                  <a href="<?= $hEsc($s0['cta_href']) ?>" class="btn btn-primary" id="btn-hero-rfq"><?= $hEsc($s0['cta_text']) ?></a>
+                  <a href="/manufacturing-guide.php" class="btn btn-outline-light">Manufacturing Guide</a>
                 </div>
               </div>
 
@@ -180,17 +195,17 @@
           </div>
         </div>
 
-        <div class="hero-slide" style="background-image: url('images/sourcing.jpg');">
+        <div class="hero-slide" style="background-image: url('<?= $hEsc($s1['bg_image']) ?>');">
           <div class="hero-slide-accent" aria-hidden="true"></div>
           <div class="container">
             <div class="hero-layout">
               <div class="hero-content">
-                <span class="hero-eyebrow">Sportswear, Gym Wear &amp; Fightwear</span>
-                <h2>Custom Sportswear &amp; Activewear Manufacturer</h2>
-                <p>Performance-driven sublimated team uniforms, compression leggings, gym wear, MMA shorts, and rash guards stitched with 4-needle flatlock seams.</p>
+                <span class="hero-eyebrow"><?= $hEsc($s1['eyebrow']) ?></span>
+                <h2><?= $hEsc($s1['title']) ?></h2>
+                <p><?= $hEsc($s1['description']) ?></p>
                 <div class="hero-cta-group">
                   <a href="#rfq" class="btn btn-primary" data-quote-category="sportswear" data-quote-qty="10">Request Sample Run</a>
-                  <a href="sports-wear.php" class="btn btn-outline-light">Explore Sportswear</a>
+                  <a href="<?= $hEsc($s1['cta_href']) ?>" class="btn btn-outline-light"><?= $hEsc($s1['cta_text']) ?></a>
                 </div>
               </div>
 
@@ -224,17 +239,17 @@
           </div>
         </div>
 
-        <div class="hero-slide" style="background-image: url('images/cutting.jpg');">
+        <div class="hero-slide" style="background-image: url('<?= $hEsc($s2['bg_image']) ?>');">
           <div class="hero-slide-accent" aria-hidden="true"></div>
           <div class="container">
             <div class="hero-layout">
               <div class="hero-content">
-                <span class="hero-eyebrow">Fashion &amp; Utility Workwear</span>
-                <h2>Tailored Collections &amp; Industrial Uniforms</h2>
-                <p>Structured fashion co-ords, blazers, reinforced cargo trousers, and corporate uniforms built from certified textiles for US, UK &amp; European brands.</p>
+                <span class="hero-eyebrow"><?= $hEsc($s2['eyebrow']) ?></span>
+                <h2><?= $hEsc($s2['title']) ?></h2>
+                <p><?= $hEsc($s2['description']) ?></p>
                 <div class="hero-cta-group">
                   <a href="#process" class="btn btn-primary">See Production Process</a>
-                  <a href="work-wear.php" class="btn btn-outline-light">Explore Workwear</a>
+                  <a href="<?= $hEsc($s2['cta_href']) ?>" class="btn btn-outline-light"><?= $hEsc($s2['cta_text']) ?></a>
                 </div>
               </div>
 
@@ -288,27 +303,25 @@
     <section class="section" id="about">
       <div class="container about-grid">
         <div class="about-media">
-          <img src="images/order_trigger.jpg" alt="Hassh Wears garment manufacturing floor in Sialkot" loading="lazy">
+          <img src="/<?= $hEsc(ltrim((string) ($hCfg['about_image'] ?? 'images/order_trigger.jpg'), '/')) ?>" alt="Hassh Wears garment manufacturing floor in Sialkot" loading="lazy">
           <div class="about-stat-box">
             <div>
-              <strong>1000+</strong>
+              <strong><?= $hEsc($hCfg['brands_supplied'] ?? '1000+') ?></strong>
               <span>Brands Supplied</span>
             </div>
             <div>
-              <strong>50+</strong>
+              <strong><?= $hEsc($hCfg['export_markets'] ?? '50+') ?></strong>
               <span>Export Markets</span>
             </div>
           </div>
         </div>
 
         <div class="about-copy">
-          <span class="section-kicker">Who We Are &mdash; Hassh Wears</span>
-          <h2>OEM &amp; Cut-and-Sew Garment Manufacturer in Sialkot, Pakistan</h2>
+          <span class="section-kicker"><?= $hEsc($hCfg['about_kicker'] ?? 'Who We Are — Hassh Wears') ?></span>
+          <h2><?= $hEsc($hCfg['about_title'] ?? 'OEM & Cut-and-Sew Garment Manufacturer in Sialkot, Pakistan') ?></h2>
+          <p><?= $hEsc($hCfg['about_p1'] ?? '') ?></p>
           <p>
-            Hassh Wears is a full-service OEM clothing manufacturer and private label apparel factory in Sialkot, Pakistan. As a dedicated clothing manufacturing partner for startups, independent labels, sports clubs, and wholesale buyers in the US, UK, and Europe, we manage every stage in-house &mdash; from textile sourcing and pattern grading to embroidery, screen printing, woven labels, and custom packaging.
-          </p>
-          <p>
-            Whether you need small-batch clothing production starting from 10&ndash;30 pieces or scaled factory runs, our team validates your GSM, fit tolerances, and pre-production sample before bulk cutting begins. New to launching a line? Read our <a href="manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">Apparel Manufacturing &amp; GSM Guide</a> or view our <a href="de-hersteller.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">European &amp; DACH export overview</a>.
+            <?= $hEsc($hCfg['about_p2'] ?? '') ?> New to launching a line? Read our <a href="/manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">Apparel Manufacturing &amp; GSM Guide</a> or view our <a href="/de-hersteller.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">European &amp; DACH export overview</a>.
           </p>
 
           <ul class="check-list">
@@ -345,71 +358,18 @@
         </div>
 
         <div class="categories-grid">
-          <a href="street-wear.php" class="category-card" id="cat-streetwear">
-            <div class="category-card-media">
-              <img src="images/cat_streetwear.png" alt="Custom streetwear hoodies and oversized tees manufacturer" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Street Wear</h3>
-              <p>Heavyweight fleece hoodies, oversized tees, French terry joggers, cargo pants, tracksuits, and varsity jackets.</p>
-              <span class="category-link">View Street Wear &rarr;</span>
-            </div>
-          </a>
-
-          <a href="sports-wear.php" class="category-card" id="cat-sportswear">
-            <div class="category-card-media">
-              <img src="images/cat_sportswear.png" alt="Custom sportswear and sublimated team uniform manufacturer Sialkot" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Sports Wear &amp; Teamwear</h3>
-              <p>Sublimated football kits, basketball, cricket, baseball &amp; hockey uniforms, cycling wear, and running apparel.</p>
-              <span class="category-link">Sportswear Manufacturer &rarr;</span>
-            </div>
-          </a>
-
-          <a href="activewear-gymwear.php" class="category-card" id="cat-activewear">
-            <div class="category-card-media">
-              <img src="images/cat_activewear.png" alt="Private label gym wear, leggings, sports bras and activewear manufacturer" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Activewear &amp; Gym Wear</h3>
-              <p>Private label leggings, seamless sports bras, compression wear, yoga sets, gym shorts, and fitness apparel.</p>
-              <span class="category-link">View Activewear &rarr;</span>
-            </div>
-          </a>
-
-          <a href="fightwear-mma.php" class="category-card" id="cat-fightwear">
-            <div class="category-card-media">
-              <img src="images/training_tops.png" alt="Custom fightwear, MMA shorts, rash guards and BJJ clothing manufacturer" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Fightwear &amp; MMA</h3>
-              <p>Custom MMA shorts, grappling &amp; kickboxing shorts, compression rash guards, boxing trunks, and BJJ uniforms.</p>
-              <span class="category-link">View Fightwear &rarr;</span>
-            </div>
-          </a>
-
-          <a href="fashion-wear.php" class="category-card" id="cat-fashionwear">
-            <div class="category-card-media">
-              <img src="images/cat_fashionwear.png" alt="Custom fashion wear co-ord sets and tailored pieces" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Fashion Wear</h3>
-              <p>Tailored blazers, co-ord sets, dresses, knit tops, button-down shirts, and wide-leg trousers.</p>
-              <span class="category-link">View Fashion Wear &rarr;</span>
-            </div>
-          </a>
-
-          <a href="work-wear.php" class="category-card" id="cat-workwear">
-            <div class="category-card-media">
-              <img src="images/cat_workwear.png" alt="Custom industrial workwear and reinforced trousers manufacturer" loading="lazy">
-            </div>
-            <div class="category-card-body">
-              <h3>Work Wear</h3>
-              <p>Cargo work trousers, hi-vis jackets, coveralls, mechanic overalls, polos, and corporate uniforms.</p>
-              <span class="category-link">View Work Wear &rarr;</span>
-            </div>
-          </a>
+          <?php foreach ($cCfg as $cSlug => $cObj): if (empty($cObj['enabled'])) continue; ?>
+            <a href="<?= $hEsc($catLink((string) $cSlug)) ?>" class="category-card" id="cat-<?= $hEsc($cSlug) ?>">
+              <div class="category-card-media">
+                <img src="/<?= $hEsc(ltrim((string) ($cObj['card_image'] ?? $cObj['heroImage'] ?? 'images/cat_streetwear.png'), '/')) ?>" alt="<?= $hEsc($cObj['card_alt'] ?? $cObj['card_title'] ?? $cSlug) ?>" loading="lazy">
+              </div>
+              <div class="category-card-body">
+                <h3><?= $hEsc($cObj['card_title'] ?? $cObj['title'] ?? $cSlug) ?></h3>
+                <p><?= $hEsc($cObj['card_desc'] ?? $cObj['introDesc'] ?? '') ?></p>
+                <span class="category-link"><?= $hEsc($cObj['card_cta'] ?? 'View Category') ?> &rarr;</span>
+              </div>
+            </a>
+          <?php endforeach; ?>
         </div>
       </div>
     </section>
@@ -640,74 +600,36 @@
         </div>
 
         <div class="reviews-grid">
-          <article class="review-frame review-frame--crimson">
-            <div class="review-frame-head">
-              <span class="review-badge">Review 01</span>
-              <span class="review-tag">Verified Client</span>
-            </div>
-            <div class="review-video-wrap">
-              <iframe
-                src="https://www.youtube.com/embed/GuoHYn_kEak?rel=0"
-                title="Hassh Wears client video review 1"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
-            </div>
-            <div class="review-frame-foot">
-              <div>
-                <h3>Custom Apparel Feedback</h3>
-                <p>Sample accuracy &amp; garment finish</p>
+          <?php foreach (($hCfg['reviews'] ?? []) as $rIdx => $rev):
+            $frameClass = match ($rIdx % 3) {
+              1 => 'review-frame--studio',
+              2 => 'review-frame--editorial',
+              default => 'review-frame--crimson',
+            };
+          ?>
+            <article class="review-frame <?= $frameClass ?>">
+              <div class="review-frame-head">
+                <span class="review-badge"><?= $rIdx === 1 ? '<span class="review-dot" aria-hidden="true"></span>' : '' ?><?= $hEsc($rev['badge'] ?? ('Review 0' . ($rIdx + 1))) ?></span>
+                <span class="review-tag"><?= $hEsc($rev['tag'] ?? 'Verified Client') ?></span>
               </div>
-              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Custom%20Apparel%20Feedback%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Custom Apparel Feedback"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
-            </div>
-          </article>
-
-          <article class="review-frame review-frame--studio">
-            <div class="review-frame-head">
-              <span class="review-badge"><span class="review-dot" aria-hidden="true"></span>Review 02</span>
-              <span class="review-tag">Verified Client</span>
-            </div>
-            <div class="review-video-wrap">
-              <iframe
-                src="https://www.youtube.com/embed/CR59ASzwQ7U?rel=0"
-                title="Hassh Wears client video review 2"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
-            </div>
-            <div class="review-frame-foot">
-              <div>
-                <h3>Production &amp; Fit Review</h3>
-                <p>Cut-and-sew consistency at scale</p>
+              <div class="review-video-wrap">
+                <iframe
+                  src="https://www.youtube.com/embed/<?= $hEsc($rev['youtube_id'] ?? '') ?>?rel=0"
+                  title="<?= $hEsc($rev['title'] ?? 'Hassh Wears client video review') ?>"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen></iframe>
               </div>
-              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Production%20%26%20Fit%20Review%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Production &amp; Fit Review"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
-            </div>
-          </article>
-
-          <article class="review-frame review-frame--editorial">
-            <div class="review-frame-head">
-              <span class="review-badge">Review 03</span>
-              <span class="review-tag">Verified Client</span>
-            </div>
-            <div class="review-video-wrap">
-              <iframe
-                src="https://www.youtube.com/embed/9MAopz24_jo?rel=0"
-                title="Hassh Wears client video review 3"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
-            </div>
-            <div class="review-frame-foot">
-              <div>
-                <h3>Brand Delivery Testimonial</h3>
-                <p>Packaging, branding &amp; dispatch</p>
+              <div class="review-frame-foot">
+                <div>
+                  <h3><?= $hEsc($rev['title'] ?? '') ?></h3>
+                  <p><?= $hEsc($rev['subtitle'] ?? '') ?></p>
+                </div>
+                <a href="https://wa.me/<?= $hEsc($waDigits) ?>?text=<?= rawurlencode('Hi, I watched your ' . ($rev['title'] ?? 'review') . ' video and want to request a quote.') ?>" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about <?= $hEsc($rev['title'] ?? 'Review') ?>"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
               </div>
-              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Brand%20Delivery%20Testimonial%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Brand Delivery Testimonial"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
-            </div>
-          </article>
+            </article>
+          <?php endforeach; ?>
         </div>
       </div>
     </section>
@@ -715,22 +637,12 @@
     <!-- Factory Stats Band -->
     <section class="stats-band" aria-label="Manufacturing scale metrics">
       <div class="container stats-band-grid">
-        <div class="stats-band-item">
-          <strong>1M+</strong>
-          <span>Garments Produced</span>
-        </div>
-        <div class="stats-band-item">
-          <strong>10&ndash;15 Days</strong>
-          <span>Average Bulk Turnaround</span>
-        </div>
-        <div class="stats-band-item">
-          <strong>1,000+</strong>
-          <span>Global Brand Clients</span>
-        </div>
-        <div class="stats-band-item">
-          <strong>30 pcs</strong>
-          <span>Standard Bulk MOQ</span>
-        </div>
+        <?php foreach (($hCfg['stats_band'] ?? []) as $st): ?>
+          <div class="stats-band-item">
+            <strong><?= $hEsc($st['value'] ?? '') ?></strong>
+            <span><?= $hEsc($st['label'] ?? '') ?></span>
+          </div>
+        <?php endforeach; ?>
       </div>
     </section>
 
@@ -891,55 +803,17 @@
         </div>
 
         <div class="faq-list">
-          <div class="faq-item active">
-            <button type="button" class="faq-question" aria-expanded="true">
-              <h3>What is your minimum order quantity (MOQ) for custom clothing?</h3>
-              <span class="faq-icon" aria-hidden="true">-</span>
-            </button>
-            <div class="faq-answer">
-              <p>Our standard bulk MOQ is 30 pieces per style and color, with flexible trial runs starting from 10 pieces per style for select stock-fabric programs so startups can test collections before scaling.</p>
+          <?php foreach (($hCfg['faqs'] ?? []) as $fIdx => $fq): ?>
+            <div class="faq-item<?= $fIdx === 0 ? ' active' : '' ?>">
+              <button type="button" class="faq-question" aria-expanded="<?= $fIdx === 0 ? 'true' : 'false' ?>">
+                <h3><?= $hEsc($fq['question'] ?? '') ?></h3>
+                <span class="faq-icon" aria-hidden="true"><?= $fIdx === 0 ? '-' : '+' ?></span>
+              </button>
+              <div class="faq-answer">
+                <p><?= $hEsc($fq['answer'] ?? '') ?></p>
+              </div>
             </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <h3>Do you provide pre-production samples before bulk manufacturing?</h3>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Yes. Pre-production samples ship within 7&ndash;10 days after your tech pack and fabric GSM are confirmed. You approve fit, stitching, and print/embroidery quality before bulk cutting starts.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <h3>What fabric options do you offer for streetwear and sportswear?</h3>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>We produce with 100% loopback and brushed cotton fleece (380&ndash;500 GSM), combed and GOTS organic cotton jersey (180&ndash;240 GSM), nylon-spandex athletic blends, and durable poly-cotton twills, plus custom Pantone dyeing.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <h3>What is the difference between private label and cut &amp; sew custom manufacturing?</h3>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Private label manufacturing lets you brand our proven ready-to-customize silhouettes with your logo, woven neck labels, embroidery, and custom packaging. Cut and sew manufacturing builds completely bespoke patterns, fits, and trim specs from scratch. Compare both models in our <a href="manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;">Clothing Manufacturing Guide</a>.</p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <h3>Where are you located, and do you ship to US, UK, and European brands?</h3>
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>Our garment factory is in Sialkot, Pakistan. We supply and ship door-to-door via DHL, FedEx, air cargo, and sea freight to US, UK, German, European, Canadian, Australian, and UAE brands.</p>
-            </div>
-          </div>
+          <?php endforeach; ?>
         </div>
       </div>
     </section>
@@ -952,10 +826,10 @@
           <p>Speak directly with our Sialkot production desk on WhatsApp or email your tech pack.</p>
         </div>
         <div class="cta-band-actions">
-          <a href="https://wa.me/923480074374?text=Hi%2C%20I%27m%20interested%20in%20bulk%20manufacturing%20with%20Hassh%20Wears." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <a href="https://wa.me/<?= $hEsc($waDigits) ?>?text=Hi%2C%20I%27m%20interested%20in%20bulk%20manufacturing%20with%20Hassh%20Wears." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
             WhatsApp Us Now
           </a>
-          <a href="mailto:hasshwears@gmail.com" class="btn btn-outline-light">
+          <a href="mailto:<?= $hEsc($bCfg['email'] ?? 'hasshwears@gmail.com') ?>" class="btn btn-outline-light">
             Email Tech Pack
           </a>
         </div>

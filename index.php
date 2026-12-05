@@ -27,8 +27,9 @@ if (is_file($vendor)) {
 
 $config = require __DIR__ . '/config/app.php';
 $repository = new App\Models\RfqRepository($config['storage_path']);
+$siteConfig = new App\Models\SiteConfig($config['storage_path']);
 $mailer = new App\Services\RfqMailer($config['mail']);
-$controller = new App\Controllers\PageController($repository, $mailer);
+$controller = new App\Controllers\PageController($repository, $mailer, $siteConfig);
 
 $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/');
 $scriptDirectory = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '')), '/');
@@ -36,6 +37,12 @@ if ($scriptDirectory !== '' && $scriptDirectory !== '/' && str_starts_with($path
     $path = substr($path, strlen($scriptDirectory)) ?: '/';
 }
 $path = '/' . ltrim($path, '/');
+
+if ($path === '/admin' || $path === '/admin.php' || str_starts_with($path, '/admin/')) {
+    $admin = new App\Controllers\AdminController($siteConfig, $repository, (string) ($config['admin_password'] ?? 'HasshAdmin@2026'));
+    $admin->handle($path === '/admin.php' ? '/admin' : $path);
+    exit;
+}
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $path === '/rfq') {
     $controller->submitRfq();
@@ -63,6 +70,11 @@ $pages = [
 
 if (isset($pages[$path])) {
     $controller->show($pages[$path]);
+    exit;
+}
+
+if (preg_match('#^/category/([a-z0-9\-]+)$#', $path, $catMatch)) {
+    $controller->showCustomCategory($catMatch[1]);
     exit;
 }
 

@@ -20,7 +20,14 @@ declare(strict_types=1);
  *   ctaDesc: string,
  *   whatsappText: string
  * } $categoryData */
-$canonicalUrl = 'https://hasshwears.com/' . $categoryData['slug'] . '.php';
+$site = $site ?? [];
+if (!empty($site['categories'][$categoryData['slug'] ?? '']) && is_array($site['categories'][$categoryData['slug']])) {
+    $categoryData = array_merge($categoryData, $site['categories'][$categoryData['slug']]);
+}
+$coreSlugs = ['street-wear', 'sports-wear', 'activewear-gymwear', 'fightwear-mma', 'fashion-wear', 'work-wear'];
+$slugVal = (string) ($categoryData['slug'] ?? '');
+$canonicalUrl = 'https://hasshwears.com/' . (in_array($slugVal, $coreSlugs, true) ? $slugVal . '.php' : 'category/' . $slugVal);
+$waNum = preg_replace('/[^0-9]/', '', (string) ($site['brand']['whatsapp_number'] ?? '923480074374'));
 $pageTitle = $categoryData['metaTitle'] ?? ($categoryData['title'] . ' Manufacturing | Hassh Wears');
 $h1Text = $categoryData['h1'] ?? $categoryData['title'];
 $ogImage = 'https://hasshwears.com/' . ltrim($categoryData['heroImage'], '/');
@@ -105,9 +112,10 @@ $quoteCategory = $slugToQuoteCategory[$categoryData['slug']] ?? 'streetwear';
   <meta name="twitter:title" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?>">
   <meta name="twitter:description" content="<?= htmlspecialchars($categoryData['metaDescription'], ENT_QUOTES, 'UTF-8') ?>">
   <meta name="twitter:image" content="<?= htmlspecialchars($ogImage, ENT_QUOTES, 'UTF-8') ?>">
-  <link rel="preload" as="image" href="<?= htmlspecialchars($categoryData['heroImage'], ENT_QUOTES, 'UTF-8') ?>">
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="index.css">
+  <link rel="preload" as="image" href="/<?= htmlspecialchars(ltrim($categoryData['heroImage'], '/'), ENT_QUOTES, 'UTF-8') ?>">
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+  <link rel="stylesheet" href="/index.css">
+  <?php include __DIR__ . '/theme-vars.php'; ?>
   <script type="application/ld+json"><?= json_encode($schemaGraph, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
 </head>
 <body>
@@ -254,7 +262,7 @@ $quoteCategory = $slugToQuoteCategory[$categoryData['slug']] ?? 'streetwear';
           <p><?= htmlspecialchars($categoryData['ctaDesc'], ENT_QUOTES, 'UTF-8') ?></p>
         </div>
         <div class="cta-band-actions">
-          <a href="https://wa.me/923480074374?text=<?= rawurlencode($categoryData['whatsappText']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          <a href="https://wa.me/<?= htmlspecialchars($waNum, ENT_QUOTES, 'UTF-8') ?>?text=<?= rawurlencode($categoryData['whatsappText']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
             WhatsApp Us Now
           </a>
           <a href="/?category=<?= urlencode($quoteCategory) ?>#rfq-form-container" class="btn btn-primary">
@@ -276,6 +284,6 @@ $quoteCategory = $slugToQuoteCategory[$categoryData['slug']] ?? 'streetwear';
   </main>
 
   <?php include __DIR__ . '/footer.php'; ?>
-  <script src="app.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

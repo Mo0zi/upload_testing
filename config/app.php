@@ -15,6 +15,7 @@ if (getenv('VERCEL') || !is_writable(dirname(__DIR__))) {
 
 return [
     'storage_path' => $env('STORAGE_PATH', $defaultStoragePath),
+    'admin_password' => $env('ADMIN_PASSWORD', 'HasshAdmin@2026'),
     'mail' => [
         'enabled' => filter_var($env('MAIL_ENABLED', 'false'), FILTER_VALIDATE_BOOL),
         'host' => $env('MAIL_HOST', 'smtp.gmail.com'),

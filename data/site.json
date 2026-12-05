@@ -1,0 +1,925 @@
+{
+    "theme": {
+        "red_primary": "#d91a22",
+        "red_dark": "#b11219",
+        "red_tint": "#fdf1f2",
+        "bg_page": "#ffffff",
+        "bg_alt": "#f7f8fa",
+        "bg_dark": "#11151d",
+        "text_primary": "#131722",
+        "text_secondary": "#4b5365",
+        "text_muted": "#727b8e"
+    },
+    "brand": {
+        "name": "HASSH WEARS",
+        "tagline": "Apparel Mfg.",
+        "topbar_note": "OEM & Private Label Apparel Manufacturer",
+        "address": "Shah Street, Mohalla Nasir Road, Sialkot 51310, Pakistan",
+        "phone": "+92 348 0074374",
+        "whatsapp_number": "923480074374",
+        "email": "hasshwears@gmail.com",
+        "footer_desc": "Sialkot-based cut-and-sew manufacturer producing custom streetwear, fashion apparel, sportswear, and workwear for global brands.",
+        "facebook_url": "https://www.facebook.com/HASSHWEARS",
+        "instagram_url": "https://www.instagram.com/hassh_wears/",
+        "tiktok_url": "https://www.tiktok.com/@hassh_wears",
+        "linkedin_url": "https://www.linkedin.com/company/102901404"
+    },
+    "home": {
+        "meta_title": "OEM Clothing & Private Label Apparel Manufacturer | Hassh Wears",
+        "meta_description": "Hassh Wears is an OEM clothing manufacturer and cut-and-sew apparel factory in Sialkot, Pakistan. Low-MOQ private label production for US, UK & EU brands.",
+        "hero_slides": [
+            {
+                "eyebrow": "Sialkot, Pakistan • Cut-and-Sew Garment Factory",
+                "title": "OEM Clothing & Private Label Apparel Manufacturer",
+                "description": "Factory-direct OEM clothing manufacturing and low-MOQ cut-and-sew production in Sialkot for global startups and independent brands — custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.",
+                "bg_image": "images/stitching2.jpg",
+                "cta_text": "Get A Quote",
+                "cta_href": "#rfq"
+            },
+            {
+                "eyebrow": "Custom Streetwear & Heavyweight Fleece",
+                "title": "Private Label Streetwear Manufacturer in Sialkot",
+                "description": "380–500 GSM heavyweight hoodies, oversized tees, French terry joggers, and cargo pants finished with 3D puff embroidery, acid wash, DTG, and screen printing.",
+                "bg_image": "images/cutting2.jpg",
+                "cta_text": "Explore Street Wear",
+                "cta_href": "street-wear.php"
+            },
+            {
+                "eyebrow": "Sublimation & Performance Activewear",
+                "title": "Sportswear, Gym Wear & Fightwear Factory",
+                "description": "Custom football kits, basketball & cricket uniforms, seamless gym leggings, compression rash guards, and MMA shorts engineered with 4-way stretch and flatlock seams.",
+                "bg_image": "images/printing.png",
+                "cta_text": "Explore Sports Wear",
+                "cta_href": "sports-wear.php"
+            }
+        ],
+        "about_kicker": "Who We Are — Hassh Wears",
+        "about_title": "OEM & Cut-and-Sew Garment Manufacturer in Sialkot, Pakistan",
+        "about_p1": "Hassh Wears is a full-service OEM clothing manufacturer and private label apparel factory in Sialkot, Pakistan. As a dedicated clothing manufacturing partner for startups, independent labels, sports clubs, and wholesale buyers in the US, UK, and Europe, we manage every stage in-house — from textile sourcing and pattern grading to embroidery, screen printing, woven labels, and custom packaging.",
+        "about_p2": "Whether you need small-batch clothing production starting from 10–30 pieces or scaled factory runs, our team validates your GSM, fit tolerances, and pre-production sample before bulk cutting begins.",
+        "about_image": "images/order_trigger.jpg",
+        "brands_supplied": "1000+",
+        "export_markets": "50+",
+        "stats_band": [
+            {
+                "value": "10–30 pcs",
+                "label": "Flexible Low MOQ Trial & Bulk"
+            },
+            {
+                "value": "7–10 Days",
+                "label": "Pre-Production Sample Dispatch"
+            },
+            {
+                "value": "12 Hours",
+                "label": "Fast Factory Quote Response"
+            },
+            {
+                "value": "50+ Countries",
+                "label": "US, UK, EU & Global Delivery"
+            }
+        ],
+        "reviews": [
+            {
+                "badge": "Review 01",
+                "tag": "Verified Client",
+                "youtube_id": "GuoHYn_kEak",
+                "title": "Custom Apparel Feedback",
+                "subtitle": "Sample accuracy & garment finish"
+            },
+            {
+                "badge": "Review 02",
+                "tag": "Verified Client",
+                "youtube_id": "CR59ASzwQ7U",
+                "title": "Production & Fit Review",
+                "subtitle": "Cut-and-sew consistency at scale"
+            },
+            {
+                "badge": "Review 03",
+                "tag": "Verified Client",
+                "youtube_id": "9MAopz24_jo",
+                "title": "Brand Delivery Testimonial",
+                "subtitle": "Packaging, branding & dispatch"
+            }
+        ],
+        "faqs": [
+            {
+                "question": "What is your minimum order quantity (MOQ) for custom clothing?",
+                "answer": "Our standard bulk MOQ is 30 pieces per style and color, with low-MOQ small-batch trial runs starting from 10 pieces per style on select stock-fabric programs so startups and independent brands can launch before scaling."
+            },
+            {
+                "question": "Do you provide pre-production samples before bulk manufacturing?",
+                "answer": "Yes. Pre-production samples ship within 7 to 10 days after your tech pack and fabric GSM are confirmed so you verify fit, stitching, embroidery, and screen printing before bulk cutting begins."
+            },
+            {
+                "question": "What fabric options and custom branding do you offer?",
+                "answer": "We mill 380 to 500 GSM heavyweight fleece, 180 to 280 GSM combed and GOTS organic cotton jersey, 4-way stretch nylon-spandex, and poly-cotton twills, paired with custom woven neck labels, embroidery, sublimation, screen printing, and branded polybag packaging."
+            },
+            {
+                "question": "Where is your clothing factory located, and do you ship to the US, UK, and Europe?",
+                "answer": "Our garment manufacturing facility is located in Sialkot, Pakistan. We manufacture and ship door-to-door via DHL, FedEx, air cargo, and sea freight to US, UK, German, European, Canadian, Australian, and UAE brands."
+            }
+        ]
+    },
+    "categories": {
+        "street-wear": {
+            "enabled": true,
+            "nav_label": "Street Wear",
+            "card_title": "Street Wear",
+            "card_desc": "Heavyweight fleece hoodies, oversized tees, French terry joggers, cargo pants, tracksuits, and varsity jackets.",
+            "card_image": "images/cat_streetwear.png",
+            "card_alt": "Custom streetwear hoodies and oversized tees manufacturer",
+            "card_cta": "View Street Wear",
+            "slug": "street-wear",
+            "title": "Street Wear",
+            "h1": "Custom & Private Label Streetwear Manufacturer",
+            "metaTitle": "Custom Streetwear & Heavyweight Hoodie Manufacturer Pakistan | Hassh Wears",
+            "metaDescription": "Hassh Wears is a custom streetwear manufacturer in Pakistan producing heavyweight hoodies, oversized t-shirts, sweatshirts, joggers, cargo pants, and private label tracksuits.",
+            "heroImage": "images/cat_streetwear.png",
+            "introKicker": "Streetwear Clothing Factory &bull; Sialkot, Pakistan",
+            "introTitle": "Cut & Sew Heavyweight Fleece & Streetwear Production",
+            "introDesc": "Boxy silhouettes, drop-shoulder fits, enzyme and acid washes, 380–500 GSM heavyweight fleece hoodies, oversized tees, joggers, and custom tracksuits tailored for streetwear brands.",
+            "subcategories": [
+                {
+                    "image": "images/cat_streetwear.png",
+                    "alt": "Custom heavyweight streetwear hoodies",
+                    "title": "Hoodies & Crewnecks",
+                    "desc": "380–500 GSM French terry and brushed fleece"
+                },
+                {
+                    "image": "images/sw_oversized_tees.png",
+                    "alt": "Oversized streetwear t-shirts",
+                    "title": "Oversized Tees",
+                    "desc": "240–300 GSM combed cotton and vintage washes"
+                },
+                {
+                    "image": "images/sw_cargos_sweatpants.png",
+                    "alt": "Cargo pants and heavyweight joggers",
+                    "title": "Cargos & Sweatpants",
+                    "desc": "Twill cargos, raw-hem sweats, and track pants"
+                },
+                {
+                    "image": "images/sw_varsity_outerwear.png",
+                    "alt": "Varsity and bomber jackets",
+                    "title": "Varsity & Outerwear",
+                    "desc": "Wool-leather varsity, bombers, and denim jackets"
+                }
+            ],
+            "sliderItems": [
+                {
+                    "image": "images/sw_boxy_zip_hoodie.png",
+                    "title": "Boxy Zip Hoodie"
+                },
+                {
+                    "image": "images/sw_puff_hoodie.png",
+                    "title": "3D Puff Fleece Hoodie"
+                },
+                {
+                    "image": "images/sw_acid_wash_tee.png",
+                    "title": "Acid-Wash Drop Tee"
+                },
+                {
+                    "image": "images/sw_denim_varsity.png",
+                    "title": "Denim & Varsity Cut"
+                },
+                {
+                    "image": "images/sw_heavy_twill_cargo.png",
+                    "title": "Heavy Twill Cargo"
+                }
+            ],
+            "capabilities": [
+                {
+                    "title": "Heavyweight Fleece & Wash Treatments",
+                    "paragraphs": [
+                        "Streetwear garments rely on structure and drape. We mill 100% cotton loopback French terry and heavy brushed fleece between 380 and 500 GSM.",
+                        "In-house laundry finishing supports enzyme washes, pigment dyeing, stone washing, and sun-fade distressing."
+                    ],
+                    "bullets": [
+                        "380–500 GSM Loopback & Fleece",
+                        "Custom Pantone & Acid Washes",
+                        "Pre-Shrunk Ribbed Cuffs & Collars"
+                    ],
+                    "image": "images/sourcing.jpg",
+                    "alt": "Streetwear cotton fabric sourcing"
+                },
+                {
+                    "title": "High-Density Prints & 3D Embroidery",
+                    "paragraphs": [
+                        "Run bold front and back graphics with plastisol, puff ink, crackle ink, discharge prints, or multi-head 3D puff and chenille embroidery.",
+                        "Every print lot is wash-tested before packing to verify ink adhesion and color fastness."
+                    ],
+                    "bullets": [
+                        "Puff, Crackle & Discharge Screen Print",
+                        "Chenille Patches & 3D Embroidery",
+                        "Custom Woven Labels & Hardware"
+                    ],
+                    "image": "images/embroidery.png",
+                    "alt": "Streetwear puff embroidery"
+                }
+            ],
+            "specs": [
+                {
+                    "product": "Hoodies & Sweatshirts",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Embroidery, Puff Print, Washes, Labels"
+                },
+                {
+                    "product": "Oversized T-Shirts",
+                    "moq": "10 pcs",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Screen Print, DTG, Acid Wash, Labels"
+                },
+                {
+                    "product": "Joggers & Cargo Pants",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Custom Pockets, Drawcords, Embroidery"
+                },
+                {
+                    "product": "Varsity & Bomber Jackets",
+                    "moq": "10 pcs",
+                    "leadTime": "4–5 Weeks",
+                    "customization": "Chenille Patches, Quilted Lining, Snaps"
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "What is the minimum order quantity for streetwear?",
+                    "answer": "Trial runs start at 10 pieces per style on stock fabrics, with standard custom-dyed bulk orders starting at 100 pieces per colorway."
+                },
+                {
+                    "question": "Can I get samples before placing a bulk order?",
+                    "answer": "Yes. Prototype samples ship in 7–10 days after tech pack approval so you can inspect fit, GSM, and prints first."
+                },
+                {
+                    "question": "Do you offer private label tags and polybags?",
+                    "answer": "Yes. We produce custom woven neck labels, care tags, hang tags, and frosted or recyclable branded polybags."
+                }
+            ],
+            "ctaTitle": "Ready to Launch Your Streetwear Collection?",
+            "ctaDesc": "Send your tech pack or sketches for custom hoodies, oversized tees, or tracksuits and get pricing within 12 hours.",
+            "whatsappText": "Hi, I'm interested in Street Wear manufacturing with Hassh Wears.",
+            "relatedLinks": [
+                {
+                    "href": "manufacturing-guide.php",
+                    "label": "Best GSM for Heavyweight Hoodies Guide"
+                },
+                {
+                    "href": "activewear-gymwear.php",
+                    "label": "Activewear & Gym Wear Manufacturing"
+                },
+                {
+                    "href": "sports-wear.php",
+                    "label": "Sublimated Sportswear & Teamwear"
+                }
+            ]
+        },
+        "sports-wear": {
+            "enabled": true,
+            "nav_label": "Sports Wear",
+            "card_title": "Sports Wear & Teamwear",
+            "card_desc": "Sublimated football kits, basketball, cricket, baseball & hockey uniforms, cycling wear, and running apparel.",
+            "card_image": "images/cat_sportswear.png",
+            "card_alt": "Custom sportswear and sublimated team uniform manufacturer Sialkot",
+            "card_cta": "Sportswear Manufacturer",
+            "slug": "sports-wear",
+            "title": "Sports Wear",
+            "h1": "Sportswear Manufacturer & Custom Team Uniform Factory",
+            "metaTitle": "Sportswear Manufacturer Pakistan | Custom Team Uniforms | Hassh Wears",
+            "metaDescription": "Leading sportswear manufacturer in Sialkot, Pakistan producing custom sublimated football kits, soccer, basketball, cricket, baseball & hockey uniforms, cycling wear, and tracksuits.",
+            "heroImage": "images/cat_sportswear.png",
+            "introKicker": "Sportswear Factory Sialkot &bull; Athletic & Teamwear",
+            "introTitle": "Sublimation Sportswear & Custom Team Uniform Manufacturing",
+            "introDesc": "Private label sportswear, club football kits, basketball, cricket, baseball & hockey uniforms, cycling wear, and running apparel engineered with moisture-wicking knits and fade-proof sublimation.",
+            "subcategories": [
+                {
+                    "image": "images/team_jerseys.png",
+                    "alt": "Custom sublimated football kits and soccer uniforms",
+                    "title": "Team Jerseys & Kits",
+                    "desc": "Football, soccer, basketball, cricket, baseball & hockey uniforms"
+                },
+                {
+                    "image": "images/training_tops.png",
+                    "alt": "Custom athletic training tops, cycling wear and running apparel",
+                    "title": "Training, Cycling & Running",
+                    "desc": "Quick-dry training tees, cycling jerseys & running apparel"
+                },
+                {
+                    "image": "images/leggings_shorts.png",
+                    "alt": "Compression shorts and athletic team bottoms",
+                    "title": "Compression & Shorts",
+                    "desc": "Four-way stretch nylon-spandex team compression & shorts"
+                },
+                {
+                    "image": "images/tracksuits_warmups.png",
+                    "alt": "Custom club tracksuits and warm-up sets",
+                    "title": "Tracksuits & Warm-Ups",
+                    "desc": "Club zip jackets, warm-up pants & team travel sets"
+                }
+            ],
+            "capabilities": [
+                {
+                    "title": "Full-Bleed Sublimation & Heat Transfers",
+                    "paragraphs": [
+                        "Our digital dye-sublimation lines infuse team colors, gradients, and player numbers directly into polyester fibers so graphics never crack, peel, or block airflow.",
+                        "For cotton-poly and nylon activewear, we apply stretchable silicone, matte vinyl, and reflective safety transfers."
+                    ],
+                    "bullets": [
+                        "All-Over Fade-Proof Sublimation",
+                        "Reflective & Silicone Active Logos",
+                        "Individual Player Names & Numbering"
+                    ],
+                    "image": "images/printing.png",
+                    "alt": "Sportswear sublimation printing"
+                },
+                {
+                    "title": "Performance Knit Fabrics & Reinforced Athletic Seams",
+                    "paragraphs": [
+                        "Competitive team uniforms require breathable moisture-wicking airflow, high tear resistance, and colorfast sublimation across every match.",
+                        "As a dedicated sportswear manufacturer, we stitch kits on 4-needle 6-thread flatlock and interlock machines using 140–240 GSM micro-mesh, eyelet, dry-fit, and tricot fleece."
+                    ],
+                    "bullets": [
+                        "140–240 GSM Breathable Dry-Fit & Micro-Mesh",
+                        "Reinforced Collar Plackets & Raglan Sleeves",
+                        "4-Needle Flatlock Chafe-Free Seams"
+                    ],
+                    "image": "images/stitching2.jpg",
+                    "alt": "Sportswear stitching and team uniform production"
+                }
+            ],
+            "specs": [
+                {
+                    "product": "Sublimated Team Jerseys",
+                    "moq": "10 pcs",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Full Sublimation, Mesh Panels, Names"
+                },
+                {
+                    "product": "Football, Basketball & Cricket Kits",
+                    "moq": "10 sets",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Woven Crests, Heat Transfers, Roster Sizing"
+                },
+                {
+                    "product": "Cycling & Running Apparel",
+                    "moq": "10 pcs",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Full-Zip Jerseys, Silicone Grippers, Pockets"
+                },
+                {
+                    "product": "Team Tracksuits & Warm-Ups",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Embroidery, Sublimation, Reflective Piping"
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Can you customize individual team names and numbers?",
+                    "answer": "Yes. Our sublimated team uniforms support unique player names, numbers, sponsor logos, and full youth-to-3XL roster sizing within a single order."
+                },
+                {
+                    "question": "What fabrics do you use as a custom sportswear manufacturer?",
+                    "answer": "We use 140–240 GSM breathable polyester micro-mesh, moisture-wicking interlock dry-fit, elastane cycling knits, and 260 GSM brushed tricot for club tracksuits."
+                },
+                {
+                    "question": "Do you offer private label sportswear tags and team packaging?",
+                    "answer": "Yes, including heat-seal tagless neck prints, woven club crests, custom silicone hang tags, and individual player-labeled polybags."
+                }
+            ],
+            "ctaTitle": "Ready to Produce Your Team Kits or Sportswear Line?",
+            "ctaDesc": "Request fabric swatches, custom sublimation jersey pricing, or a bulk club quote.",
+            "whatsappText": "Hi, I'm interested in Sports Wear manufacturing with Hassh Wears.",
+            "relatedLinks": [
+                {
+                    "href": "activewear-gymwear.php",
+                    "label": "Activewear & Gym Wear Manufacturer"
+                },
+                {
+                    "href": "fightwear-mma.php",
+                    "label": "Fightwear, MMA & Boxing Apparel"
+                },
+                {
+                    "href": "manufacturing-guide.php",
+                    "label": "How Custom Sports Uniforms Are Made"
+                }
+            ]
+        },
+        "activewear-gymwear": {
+            "enabled": true,
+            "nav_label": "Activewear & Gym",
+            "card_title": "Activewear & Gym Wear",
+            "card_desc": "Private label leggings, seamless sports bras, compression wear, yoga sets, gym shorts, and fitness apparel.",
+            "card_image": "images/cat_activewear.png",
+            "card_alt": "Private label gym wear, leggings, sports bras and activewear manufacturer",
+            "card_cta": "View Activewear",
+            "slug": "activewear-gymwear",
+            "title": "Activewear & Gym Wear",
+            "h1": "Custom Activewear & Gym Wear Manufacturer in Pakistan",
+            "metaTitle": "Activewear, Gym Wear & Leggings Manufacturer Pakistan | Hassh Wears",
+            "metaDescription": "Hassh Wears is a private label activewear and gym wear manufacturer in Pakistan producing custom leggings, sports bras, compression wear, yoga sets, and workout clothes with low MOQs.",
+            "heroImage": "images/cat_activewear.png",
+            "introKicker": "Gym Wear &amp; Fitness Apparel &bull; Sialkot, Pakistan",
+            "introTitle": "Private Label Gym Clothing, Leggings &amp; Compression Wear",
+            "introDesc": "Squat-proof nylon-spandex leggings, high-support sports bras, yoga wear, gym shorts, and compression training apparel engineered with 4-way stretch and chafe-free flatlock seams.",
+            "subcategories": [
+                {
+                    "image": "images/aw_leggings_yoga.png",
+                    "alt": "Custom gym leggings and yoga wear manufacturer",
+                    "title": "Leggings &amp; Yoga Wear",
+                    "desc": "High-waisted squat-proof leggings, scrunch-bum &amp; yoga sets"
+                },
+                {
+                    "image": "images/aw_compression_tops.png",
+                    "alt": "Custom compression wear and gym tops manufacturer",
+                    "title": "Compression &amp; Gym Tops",
+                    "desc": "Base-layer compression shirts, fitted tanks &amp; seamless tops"
+                },
+                {
+                    "image": "images/tracksuits_warmups.png",
+                    "alt": "Custom fitness warm-ups and workout tracksuits",
+                    "title": "Gym Hoodies &amp; Tracksuits",
+                    "desc": "Pump covers, cropped zip jackets &amp; performance joggers"
+                },
+                {
+                    "image": "images/aw_sports_bras_shorts.png",
+                    "alt": "Custom sports bras and gym shorts manufacturer",
+                    "title": "Sports Bras &amp; Shorts",
+                    "desc": "Racerback sports bras, double-layered gym shorts &amp; sets"
+                }
+            ],
+            "capabilities": [
+                {
+                    "title": "Squat-Proof Nylon-Spandex &amp; 4-Way Stretch Fabrics",
+                    "paragraphs": [
+                        "Fitness clothing and private label gym wear require reliable opacity under deep stretch, soft brushed handfeel, and fast moisture wicking.",
+                        "As a dedicated activewear manufacturer in Pakistan, we mill 220&ndash;320 GSM nylon-elastane, brushed interlock, and recycled polyester-spandex blends custom-dyed to your brand Pantone codes."
+                    ],
+                    "bullets": [
+                        "220–320 GSM Squat-Proof Nylon-Spandex",
+                        "4-Needle 6-Thread Flatlock Seams",
+                        "Moisture-Wicking &amp; Anti-Odor Finishes"
+                    ],
+                    "image": "images/stitching2.jpg",
+                    "alt": "Flatlock activewear stitching in Sialkot factory"
+                },
+                {
+                    "title": "Silicone Logos, Tagless Care Prints &amp; Custom Packaging",
+                    "paragraphs": [
+                        "Performance wear and yoga apparel demand stretch-safe branding that never cracks during high-intensity training.",
+                        "We apply high-build silicone transfers, matte heat-seal neck labels, custom jacquard elastic waistbands, and frosted zipper polybags ready for direct-to-consumer fulfillment."
+                    ],
+                    "bullets": [
+                        "Raised Silicone &amp; Reflective Transfers",
+                        "Tagless Heat-Seal Size &amp; Care Labels",
+                        "Custom Jacquard Waistbands &amp; Frosted Bags"
+                    ],
+                    "image": "images/packaging.png",
+                    "alt": "Private label activewear custom packaging"
+                }
+            ],
+            "specs": [
+                {
+                    "product": "Custom Gym Leggings &amp; Tights",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Flatlock Seams, Scrunch Fit, Silicone Logo"
+                },
+                {
+                    "product": "Custom Sports Bras &amp; Crop Tops",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Removable Pads, Custom Elastics, Heat Seal"
+                },
+                {
+                    "product": "Compression Wear &amp; Base Layers",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Raglan Mesh Panels, Sublimation, Reflective Print"
+                },
+                {
+                    "product": "Gym Shorts &amp; Yoga Sets",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Zipper Pockets, Inner Liner, Woven Labels"
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "What fabrics do you use as a leggings and sports bra manufacturer?",
+                    "answer": "We use 240–320 GSM nylon-spandex (75/25 or 80/20) and brushed polyester-elastane blends tested for squat-proof opacity, 4-way stretch recovery, and sweat wicking."
+                },
+                {
+                    "question": "Can startups order low-MOQ private label gym clothing?",
+                    "answer": "Yes. Our standard bulk MOQ is 30 pieces per style and color, with small-batch trial runs starting from 10 pieces per style on stock activewear colors."
+                },
+                {
+                    "question": "Do you manufacture seamless-look yoga wear and compression apparel?",
+                    "answer": "Yes. We manufacture sleek flatlock-stitched compression sets, contour-panel leggings, and high-support sports bras with custom silicone logos and tagless neck labels."
+                }
+            ],
+            "ctaTitle": "Ready to Launch Your Private Label Activewear Line?",
+            "ctaDesc": "Send your tech packs or reference leggings/sports bra designs for factory pricing within 12 hours.",
+            "whatsappText": "Hi, I'm interested in Activewear & Gym Wear manufacturing with Hassh Wears.",
+            "relatedLinks": [
+                {
+                    "href": "sports-wear.php",
+                    "label": "Teamwear &amp; Sublimation Sportswear"
+                },
+                {
+                    "href": "fightwear-mma.php",
+                    "label": "Fightwear, Rash Guards &amp; MMA Apparel"
+                },
+                {
+                    "href": "manufacturing-guide.php",
+                    "label": "Apparel GSM &amp; Sampling Guide"
+                }
+            ]
+        },
+        "fightwear-mma": {
+            "enabled": true,
+            "nav_label": "Fightwear & MMA",
+            "card_title": "Fightwear & MMA",
+            "card_desc": "Custom MMA shorts, grappling & kickboxing shorts, compression rash guards, boxing trunks, and BJJ uniforms.",
+            "card_image": "images/cat_fightwear.png",
+            "card_alt": "Custom fightwear, MMA shorts, rash guards and BJJ clothing manufacturer",
+            "card_cta": "View Fightwear",
+            "slug": "fightwear-mma",
+            "title": "Fightwear & MMA Apparel",
+            "h1": "Custom Fightwear, MMA &amp; Boxing Apparel Manufacturer",
+            "metaTitle": "Fightwear, MMA Shorts, Rash Guard & BJJ Manufacturer Pakistan | Hassh Wears",
+            "metaDescription": "Fightwear manufacturer in Sialkot, Pakistan producing custom MMA shorts, grappling & kickboxing shorts, compression rash guards, boxing shorts, and BJJ martial arts uniforms.",
+            "heroImage": "images/stitching2.jpg",
+            "introKicker": "Combat Sports Apparel &bull; Sialkot, Pakistan",
+            "introTitle": "Custom Fightwear, Grappling Shorts &amp; Rash Guard Production",
+            "introDesc": "Private label fightwear and custom combat sports apparel built for MMA gyms, BJJ academies, and fight brands &mdash; reinforced split-seam fight shorts, 4-way stretch rash guards, and satin boxing trunks.",
+            "subcategories": [
+                {
+                    "image": "images/fw_rash_guards.png",
+                    "alt": "Custom compression rash guards for MMA and BJJ",
+                    "title": "Custom Rash Guards",
+                    "desc": "Long- &amp; short-sleeve 240 GSM sublimated IBJJF/no-gi compression"
+                },
+                {
+                    "image": "images/fw_mma_shorts.png",
+                    "alt": "Custom sublimated MMA shorts and grappling shorts",
+                    "title": "MMA &amp; Grappling Shorts",
+                    "desc": "4-way stretch flex panels, velcro hook-and-loop &amp; internal drawcords"
+                },
+                {
+                    "image": "images/fw_fight_spats.png",
+                    "alt": "BJJ compression spats and kickboxing shorts",
+                    "title": "Kickboxing &amp; Fight Spats",
+                    "desc": "Thai/kickboxing satin shorts and reinforced grappling tights"
+                },
+                {
+                    "image": "images/tracksuits_warmups.png",
+                    "alt": "Custom boxing robes, walkout hoodies and gym warm-ups",
+                    "title": "Boxing &amp; Walkout Kits",
+                    "desc": "Satin boxing shorts, ring jackets, and team corner tracksuits"
+                }
+            ],
+            "capabilities": [
+                {
+                    "title": "Reinforced Fightwear Seams &amp; Full-Bleed Sublimation",
+                    "paragraphs": [
+                        "Combat sports apparel faces extreme pulling, mat friction, and repeated high-heat laundering. We build MMA shorts and grappling gear using 4-way stretch ripstop micro-poly, Lycra crotch gussets, and triple-needle bar-tacked side slits.",
+                        "All rash guards and BJJ no-gi tops feature 4-needle 6-thread flatlock stitching with fade-proof dye sublimation so rank colors and gym crests never crack or peel."
+                    ],
+                    "bullets": [
+                        "Triple-Stitched &amp; Bar-Tacked Fight Shorts",
+                        "IBJJF-Compliant Sublimated Rash Guards",
+                        "Non-Abrasive Silicone Gripper Hems"
+                    ],
+                    "image": "images/printing.png",
+                    "alt": "Sublimation printing for MMA shorts and rash guards"
+                },
+                {
+                    "title": "BJJ Gis, Martial Arts Uniforms &amp; Private Label Branding",
+                    "paragraphs": [
+                        "Located in Sialkot &mdash; globally known for combat sports manufacturing &mdash; Hassh Wears supplies custom BJJ clothing, karate/taekwondo martial arts uniforms, and satin boxing shorts.",
+                        "Add custom woven patches, high-density embroidery, custom-printed inside waistbands, and retail polybags."
+                    ],
+                    "bullets": [
+                        "Pearl Weave BJJ Gis &amp; Ripstop Pants",
+                        "Satin &amp; Microfiber Boxing Trunks",
+                        "Custom Gym Badges, Embroidery &amp; Packaging"
+                    ],
+                    "image": "images/embroidery.png",
+                    "alt": "Custom embroidery patches for fightwear and BJJ uniforms"
+                }
+            ],
+            "specs": [
+                {
+                    "product": "Custom MMA &amp; Grappling Shorts",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Sublimation, Flex Gusset, Velcro Closure"
+                },
+                {
+                    "product": "Custom Rash Guards &amp; Spats",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Full Sublimation, Flatlock Seams, Rubber Hem"
+                },
+                {
+                    "product": "Boxing &amp; Kickboxing Shorts",
+                    "moq": "30 pcs (10 trial)",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Satin / Mesh, Wide Elastic Waist, Embroidery"
+                },
+                {
+                    "product": "BJJ &amp; Martial Arts Uniforms",
+                    "moq": "30 pcs",
+                    "leadTime": "4–5 Weeks",
+                    "customization": "350–550 GSM Pearl Weave, Woven Patches"
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "What fabrics do you use for custom MMA shorts and rash guards?",
+                    "answer": "For MMA and grappling shorts we use 160–200 GSM 4-way stretch polyester-spandex or micro-ripstop with Lycra crotch panels. For rash guards we use 230–260 GSM high-compression polyester-spandex that resists mat burn and pilling."
+                },
+                {
+                    "question": "Can you produce private label fightwear for gyms and combat brands?",
+                    "answer": "Yes. As a private label fightwear manufacturer in Pakistan, we customize every detail including sublimated artwork, silicone waistband grippers, woven patches, and branded packaging starting from low MOQs."
+                },
+                {
+                    "question": "Do you manufacture both no-gi fightwear and traditional martial arts uniforms?",
+                    "answer": "Yes. Alongside rash guards, spats, MMA shorts, and boxing trunks, we manufacture pearl-weave BJJ gis and cotton/poly-cotton martial arts uniforms."
+                }
+            ],
+            "ctaTitle": "Ready to Produce Custom Fightwear or Gym Kits?",
+            "ctaDesc": "Send your rash guard, MMA short, or BJJ uniform artwork for a factory quote within 12 hours.",
+            "whatsappText": "Hi, I'm interested in Fightwear & MMA Apparel manufacturing with Hassh Wears.",
+            "relatedLinks": [
+                {
+                    "href": "sports-wear.php",
+                    "label": "Teamwear &amp; Sublimation Uniforms"
+                },
+                {
+                    "href": "activewear-gymwear.php",
+                    "label": "Compression &amp; Gym Wear Manufacturing"
+                },
+                {
+                    "href": "manufacturing-guide.php",
+                    "label": "How Sublimated Uniforms Are Made"
+                }
+            ]
+        },
+        "fashion-wear": {
+            "enabled": true,
+            "nav_label": "Fashion Wear",
+            "card_title": "Fashion Wear",
+            "card_desc": "Tailored blazers, co-ord sets, dresses, knit tops, button-down shirts, and wide-leg trousers.",
+            "card_image": "images/cat_fashionwear.png",
+            "card_alt": "Custom fashion wear co-ord sets and tailored pieces",
+            "card_cta": "View Fashion Wear",
+            "slug": "fashion-wear",
+            "title": "Fashion Wear",
+            "h1": "Custom Fashion Wear & Tailored Apparel Manufacturer",
+            "metaTitle": "Custom Fashion Wear & Private Label Apparel Manufacturer | Hassh Wears",
+            "metaDescription": "Cut and sew fashion wear manufacturer in Pakistan producing tailored blazers, co-ord sets, dresses, knit tops, and wide-leg trousers for boutique and independent clothing brands.",
+            "heroImage": "images/cat_fashionwear.png",
+            "introKicker": "Contemporary Apparel",
+            "introTitle": "Custom Fashion Wear Manufacturing",
+            "introDesc": "Structured tailoring, clean drape, and refined finishing for contemporary fashion labels, boutique collections, and private-label brands.",
+            "subcategories": [
+                {
+                    "image": "images/fashion_tailored_set.png",
+                    "alt": "Tailored vest, shirt, and wide-leg trousers",
+                    "title": "Dresses & Skirts",
+                    "desc": "Woven, satin, linen, and stretch silhouettes"
+                },
+                {
+                    "image": "images/tops_blouses.png",
+                    "alt": "Blouses and knit tops",
+                    "title": "Tops & Blouses",
+                    "desc": "Button-downs, rib knits, and custom trims"
+                },
+                {
+                    "image": "images/coord_sets.png",
+                    "alt": "Matched co-ord sets",
+                    "title": "Co-ord Sets",
+                    "desc": "Color-matched two-piece resort and lounge sets"
+                },
+                {
+                    "image": "images/tailored_outerwear.png",
+                    "alt": "Tailored blazers and trousers",
+                    "title": "Tailored Outerwear",
+                    "desc": "Blazers, trench coats, and wide-leg trousers"
+                }
+            ],
+            "capabilities": [
+                {
+                    "title": "Pattern Drafting & Garment Drape",
+                    "paragraphs": [
+                        "Contemporary fashion pieces depend on balanced proportions, clean darting, and accurate grading across size runs.",
+                        "Our pattern masters develop first blocks directly from your sketches, spec sheets, or reference garments and refine fit through proto and PP sampling."
+                    ],
+                    "bullets": [
+                        "CAD Pattern Grading (XS–3XL)",
+                        "Clean French Seams & Concealed Zippers",
+                        "Interlining & Fusing for Structured Collars"
+                    ],
+                    "image": "images/patternmaking.png",
+                    "alt": "Fashion pattern drafting and grading"
+                },
+                {
+                    "title": "Woven, Satin & Fine Knit Sourcing",
+                    "paragraphs": [
+                        "We source cotton poplin, linen blends, twill suiting, viscose, crepe, and fine-gauge combed cotton knits matched to your seasonal palette.",
+                        "Custom dyed buttons, piping, branded metal trims, and woven care labels complete each garment for retail hangers."
+                    ],
+                    "bullets": [
+                        "Cotton Poplin, Linen & Suiting Twill",
+                        "Pantone Color Matching & Lab Dips",
+                        "Retail Pressing & Hanger-Ready Packing"
+                    ],
+                    "image": "images/sourcing.jpg",
+                    "alt": "Fashion textile sourcing"
+                }
+            ],
+            "specs": [
+                {
+                    "product": "Co-ord Sets & Loungewear",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Custom Cuts, Piping, Woven Labels"
+                },
+                {
+                    "product": "Dresses & Skirts",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Lining, Zippers, Custom Prints"
+                },
+                {
+                    "product": "Button-Downs & Blouses",
+                    "moq": "10 pcs",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Embossed Buttons, Collar Stays, Embroidery"
+                },
+                {
+                    "product": "Blazers & Tailored Trousers",
+                    "moq": "10 pcs",
+                    "leadTime": "4–5 Weeks",
+                    "customization": "Full Lining, Interlining, Branded Trims"
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Can you produce garments from reference photos or sketches?",
+                    "answer": "Yes. Share sketches, measurements, or a physical sample and our pattern team will create the tech pack and prototype sample."
+                },
+                {
+                    "question": "What is the sample turnaround time for fashion wear?",
+                    "answer": "First prototype samples are typically completed within 7–10 days after fabric and trim confirmation."
+                },
+                {
+                    "question": "Do you handle custom labels and retail packaging?",
+                    "answer": "Yes, including woven neck labels, size tabs, swing tags, branded tissue, and polybags."
+                }
+            ],
+            "ctaTitle": "Ready to Develop Your Fashion Line?",
+            "ctaDesc": "Send your tech pack or style references for pricing within 12 hours.",
+            "whatsappText": "Hi, I'm interested in Fashion Wear manufacturing with Hassh Wears.",
+            "relatedLinks": [
+                {
+                    "href": "street-wear.php",
+                    "label": "Custom Streetwear & Fleece"
+                },
+                {
+                    "href": "manufacturing-guide.php",
+                    "label": "Private Label vs Cut & Sew Guide"
+                }
+            ]
+        },
+        "work-wear": {
+            "enabled": true,
+            "nav_label": "Work Wear",
+            "card_title": "Work Wear",
+            "card_desc": "Heavy-duty cargo trousers, hi-vis safety jackets, industrial coveralls, and utility uniforms built for durability.",
+            "card_image": "images/cat_workwear.png",
+            "card_alt": "Industrial workwear cargo trousers and hi-vis jackets",
+            "card_cta": "View Work Wear",
+            "slug": "work-wear",
+            "title": "Work Wear",
+            "h1": "Custom Workwear & Industrial Uniform Manufacturer",
+            "metaTitle": "Custom Workwear & Uniform Clothing Manufacturer Pakistan | Hassh Wears",
+            "metaDescription": "Industrial workwear and corporate uniform manufacturer in Pakistan producing reinforced cargo trousers, hi-vis jackets, coveralls, mechanic overalls, and uniform shirts.",
+            "heroImage": "images/cat_workwear.png",
+            "introKicker": "Industrial & Corporate Uniforms",
+            "introTitle": "Durable Custom Workwear Manufacturing",
+            "introDesc": "Reinforced utility garments and corporate uniforms built from heavy poly-cotton twill, ripstop, and high-visibility safety fabrics.",
+            "subcategories": [
+                {
+                    "image": "images/uniform_shirts.png",
+                    "alt": "Corporate uniform shirts and polos",
+                    "title": "Uniform Shirts & Polos",
+                    "desc": "Heavy pique polos and crisp twill work shirts"
+                },
+                {
+                    "image": "images/hivis_workwear.png",
+                    "alt": "High-visibility safety jackets",
+                    "title": "Hi-Vis Workwear",
+                    "desc": "Fluorescent fabrics and reflective tape trims"
+                },
+                {
+                    "image": "images/cargo_trousers.png",
+                    "alt": "Reinforced cargo work trousers",
+                    "title": "Cargo Work Trousers",
+                    "desc": "Holster pockets, knee-pad slots, triple stitching"
+                },
+                {
+                    "image": "images/coveralls_jackets.png",
+                    "alt": "Industrial coveralls and overalls",
+                    "title": "Coveralls & Jackets",
+                    "desc": "Full boiler suits, aprons, and cold-weather layers"
+                }
+            ],
+            "capabilities": [
+                {
+                    "title": "Reinforced Construction & Utility Hardware",
+                    "paragraphs": [
+                        "Industrial workwear endures daily abrasion, repeated laundering, and heavy tool loads. We reinforce stress points with bar-tack stitching, triple-needle felled seams, and Cordura-style knee panels.",
+                        "All zippers, snap fasteners, and hook-and-loop closures are specified for heavy-duty field use."
+                    ],
+                    "bullets": [
+                        "Triple-Needle Seams & Bar-Tack Stress Points",
+                        "Heavyweight Poly-Cotton Twill & Ripstop",
+                        "Reflective Tape & Knee-Pad Pocket Options"
+                    ],
+                    "image": "images/cutting.jpg",
+                    "alt": "Workwear fabric cutting and reinforcement"
+                },
+                {
+                    "title": "Company Branding & Uniform Identification",
+                    "paragraphs": [
+                        "We apply company logos using high-stitch-count industrial embroidery, heat-sealed emblems, or screen printing designed to hold up to commercial washing.",
+                        "Orders can be packed individually by employee size or bundled by department for straightforward site distribution."
+                    ],
+                    "bullets": [
+                        "Commercial-Wash Embroidery & Patches",
+                        "Custom Corporate Color Matching",
+                        "Individual Size-Sorted Polybag Packing"
+                    ],
+                    "image": "images/embroidery.png",
+                    "alt": "Embroidered corporate uniform branding"
+                }
+            ],
+            "specs": [
+                {
+                    "product": "Cargo Work Pants & Shorts",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Utility Pockets, Bar-Tacks, Knee Panels"
+                },
+                {
+                    "product": "Hi-Vis Jackets & Vests",
+                    "moq": "10 pcs",
+                    "leadTime": "3–4 Weeks",
+                    "customization": "Reflective Tape, Logo Embroidery, Zippers"
+                },
+                {
+                    "product": "Work Shirts & Pique Polos",
+                    "moq": "10 pcs",
+                    "leadTime": "2–3 Weeks",
+                    "customization": "Chest Embroidery, Screen Print, Labels"
+                },
+                {
+                    "product": "Coveralls & Boiler Suits",
+                    "moq": "10 pcs",
+                    "leadTime": "4–5 Weeks",
+                    "customization": "Two-Way Zippers, Tool Loops, Badges"
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "What fabric weights are standard for work trousers and coveralls?",
+                    "answer": "We typically manufacture work trousers and coveralls in 240–320 GSM poly-cotton twill (65/35 or 80/20) and 100% cotton drill or ripstop depending on site requirements."
+                },
+                {
+                    "question": "Can you match our company uniform colors and logo placement?",
+                    "answer": "Yes. Share your Pantone codes and logo vector files and we will prepare a pre-production sample with exact placement."
+                },
+                {
+                    "question": "Do you support mixed size breakdowns in one order?",
+                    "answer": "Yes, you can split quantities across standard and extended sizes (S–5XL) within each style order."
+                }
+            ],
+            "ctaTitle": "Need Reliable Uniforms for Your Workforce or Brand?",
+            "ctaDesc": "Send your uniform specs for factory pricing and sample lead times.",
+            "whatsappText": "Hi, I'm interested in Work Wear manufacturing with Hassh Wears.",
+            "relatedLinks": [
+                {
+                    "href": "sports-wear.php",
+                    "label": "Custom Teamwear & Uniforms"
+                },
+                {
+                    "href": "manufacturing-guide.php",
+                    "label": "Sampling & Quality Control Process"
+                }
+            ]
+        }
+    }
+}

@@ -4,6 +4,7 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Models\RfqRepository;
+use App\Models\SiteConfig;
 use App\Services\RfqMailer;
 
 final class PageController
@@ -11,6 +12,7 @@ final class PageController
     public function __construct(
         private RfqRepository $repository,
         private RfqMailer $mailer,
+        private SiteConfig $siteConfig,
     ) {
     }
 
@@ -20,8 +22,23 @@ final class PageController
         $successMessage = $_SESSION['flash_success'] ?? '';
         $errorMessage = $_SESSION['flash_error'] ?? '';
         unset($_SESSION['flash_success'], $_SESSION['flash_error']);
+        $site = $this->siteConfig->load();
 
         require __DIR__ . '/../Views/pages/' . $page . '.php';
+    }
+
+    public function showCustomCategory(string $slug): void
+    {
+        $site = $this->siteConfig->load();
+        $categoryData = $site['categories'][$slug] ?? null;
+        if (!is_array($categoryData) || empty($categoryData['enabled'])) {
+            http_response_code(404);
+            header('X-Robots-Tag: noindex, follow');
+            echo '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Category Not Found</title><link rel="stylesheet" href="/index.css"></head><body><main class="section"><div class="container" style="text-align:center;padding:80px 20px;"><h1>Category Not Found</h1><a href="/" class="btn btn-primary">Return Home</a></div></main></body></html>';
+            return;
+        }
+        $activePage = $slug;
+        require __DIR__ . '/../Views/partials/category-page.php';
     }
 
     public function submitRfq(): void

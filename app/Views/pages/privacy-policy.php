@@ -7,8 +7,9 @@
   <meta name="description" content="Hassh Wears privacy policy detailing how RFQ contact and custom apparel manufacturing enquiry details are handled.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://hasshwears.com/privacy-policy.php">
-  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+  <link rel="stylesheet" href="/index.css">
+  <?php include __DIR__ . '/../partials/theme-vars.php'; ?>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>

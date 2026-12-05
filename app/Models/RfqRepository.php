@@ -62,4 +62,29 @@ final class RfqRepository
         flock($handle, LOCK_UN);
         fclose($handle);
     }
+
+    /** @return list<array<string, mixed>> */
+    public function all(): array
+    {
+        if (class_exists(SQLite3::class) && is_file($this->storagePath . '/.hassh_wears.sqlite')) {
+            try {
+                $db = new SQLite3($this->storagePath . '/.hassh_wears.sqlite');
+                $res = @$db->query('SELECT name, email, phone, category, quantity, details, created_at FROM rfqs ORDER BY id DESC LIMIT 100');
+                if ($res !== false) {
+                    $rows = [];
+                    while ($row = $res->fetchArray(SQLITE3_ASSOC)) {
+                        $rows[] = $row;
+                    }
+                    return $rows;
+                }
+            } catch (\Throwable) {
+            }
+        }
+        $file = $this->storagePath . '/.rfqs.json';
+        if (is_file($file)) {
+            $data = json_decode((string) file_get_contents($file), true);
+            return is_array($data) ? array_reverse($data) : [];
+        }
+        return [];
+    }
 }
