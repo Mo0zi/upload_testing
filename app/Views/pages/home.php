@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Custom &amp; Private Label Clothing Manufacturer Pakistan | Hassh Wears</title>
-  <meta name="description" content="Hassh Wears is a cut and sew custom clothing and private label apparel manufacturer in Sialkot, Pakistan. Low MOQ production for US, UK &amp; EU brands.">
+  <title>OEM Clothing &amp; Private Label Apparel Manufacturer | Hassh Wears</title>
+  <meta name="description" content="Hassh Wears is an OEM clothing manufacturer and cut-and-sew apparel factory in Sialkot, Pakistan. Low-MOQ private label production for US, UK &amp; EU brands.">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
   <meta property="og:type" content="website">
@@ -144,9 +144,9 @@
           <div class="container">
             <div class="hero-layout">
               <div class="hero-content">
-                <span class="hero-eyebrow">OEM &amp; Cut-and-Sew Garment Factory</span>
-                <h1>Custom &amp; Private Label Clothing Manufacturer in Pakistan</h1>
-                <p>Low-MOQ cut-and-sew production in Sialkot for global startups and independent brands &mdash; custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.</p>
+                <span class="hero-eyebrow">Sialkot, Pakistan &bull; Cut-and-Sew Garment Factory</span>
+                <h1>OEM Clothing &amp; Private Label Apparel Manufacturer</h1>
+                <p>Factory-direct OEM clothing manufacturing and low-MOQ cut-and-sew production in Sialkot for global startups and independent brands &mdash; custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.</p>
                 <div class="hero-cta-group">
                   <a href="#rfq" class="btn btn-primary" id="btn-hero-rfq">Get A Quote</a>
                   <a href="manufacturing-guide.php" class="btn btn-outline-light">Manufacturing Guide</a>
@@ -306,7 +306,7 @@
 
         <div class="about-copy">
           <span class="section-kicker">Who We Are &mdash; Hassh Wears</span>
-          <h2>Cut &amp; Sew Garment Manufacturer in Sialkot, Pakistan</h2>
+          <h2>OEM &amp; Cut-and-Sew Garment Manufacturer in Sialkot, Pakistan</h2>
           <p>
             Hassh Wears is a full-service OEM clothing manufacturer and private label apparel factory in Sialkot, Pakistan. As a dedicated clothing manufacturing partner for startups, independent labels, sports clubs, and wholesale buyers in the US, UK, and Europe, we manage every stage in-house &mdash; from textile sourcing and pattern grading to embroidery, screen printing, woven labels, and custom packaging.
           </p>
@@ -366,7 +366,7 @@
             <div class="category-card-body">
               <h3>Sports Wear &amp; Teamwear</h3>
               <p>Sublimated football kits, basketball, cricket, baseball &amp; hockey uniforms, cycling wear, and running apparel.</p>
-              <span class="category-link">View Sports Wear &rarr;</span>
+              <span class="category-link">Sportswear Manufacturer &rarr;</span>
             </div>
           </a>
 
