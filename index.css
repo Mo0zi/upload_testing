@@ -407,7 +407,67 @@ button {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+}
+
+/* Language Translator Switcher */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  height: 38px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  color: var(--text-primary);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.lang-switcher:focus-within,
+.lang-switcher:hover {
+  border-color: var(--red-primary);
+}
+
+.lang-switcher-icon {
+  color: var(--red-primary);
+  flex-shrink: 0;
+}
+
+.lang-select {
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+  padding-right: 2px;
+  max-width: 112px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Hide Google Translate top banner & hover tooltip */
+.goog-te-banner-frame.skiptranslate,
+iframe.skiptranslate,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+#goog-gt-tt,
+.goog-te-balloon-frame {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
 }
 
 .mobile-menu-toggle {
@@ -2069,6 +2129,17 @@ button {
 
   .header-actions .btn {
     display: none;
+  }
+
+  .lang-switcher {
+    height: 36px;
+    padding: 0 8px;
+    gap: 4px;
+  }
+
+  .lang-select {
+    max-width: 84px;
+    font-size: 0.74rem;
   }
 
   .nav-mobile-cta {
