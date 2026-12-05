@@ -6,6 +6,7 @@ $cCfg = $site['categories'] ?? [];
 $hEsc = static fn (mixed $v): string => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
 $coreSlugs = ['street-wear', 'sports-wear', 'activewear-gymwear', 'fightwear-mma', 'fashion-wear', 'work-wear'];
 $catLink = static fn (string $slug): string => in_array($slug, $coreSlugs, true) ? '/' . $slug . '.php' : '/category/' . $slug;
+$imgSrc = static fn (string $u): string => (str_starts_with($u, 'data:') || str_starts_with($u, 'http://') || str_starts_with($u, 'https://')) ? $u : '/' . ltrim($u, '/');
 $waDigits = preg_replace('/[^0-9]/', '', (string) ($bCfg['whatsapp_number'] ?? '923480074374'));
 $slides = $hCfg['hero_slides'] ?? [];
 $s0 = $slides[0] ?? ['eyebrow' => 'Sialkot, Pakistan • Cut-and-Sew Garment Factory', 'title' => 'OEM Clothing & Private Label Apparel Manufacturer', 'description' => 'Factory-direct OEM clothing manufacturing and low-MOQ cut-and-sew production in Sialkot for global startups and independent brands — custom streetwear, sportswear, gym wear, fightwear, and workwear with custom labels and packaging.', 'bg_image' => 'images/stitching2.jpg', 'cta_text' => 'Get A Quote', 'cta_href' => '#rfq'];
@@ -303,7 +304,7 @@ $s2 = $slides[2] ?? ['eyebrow' => 'Fashion & Utility Workwear', 'title' => 'Tail
     <section class="section" id="about">
       <div class="container about-grid">
         <div class="about-media">
-          <img src="/<?= $hEsc(ltrim((string) ($hCfg['about_image'] ?? 'images/order_trigger.jpg'), '/')) ?>" alt="Hassh Wears garment manufacturing floor in Sialkot" loading="lazy">
+          <img src="<?= $hEsc($imgSrc((string) ($hCfg['about_image'] ?? 'images/order_trigger.jpg'))) ?>" alt="Hassh Wears garment manufacturing floor in Sialkot" loading="lazy">
           <div class="about-stat-box">
             <div>
               <strong><?= $hEsc($hCfg['brands_supplied'] ?? '1000+') ?></strong>
@@ -361,7 +362,7 @@ $s2 = $slides[2] ?? ['eyebrow' => 'Fashion & Utility Workwear', 'title' => 'Tail
           <?php foreach ($cCfg as $cSlug => $cObj): if (empty($cObj['enabled'])) continue; ?>
             <a href="<?= $hEsc($catLink((string) $cSlug)) ?>" class="category-card" id="cat-<?= $hEsc($cSlug) ?>">
               <div class="category-card-media">
-                <img src="/<?= $hEsc(ltrim((string) ($cObj['card_image'] ?? $cObj['heroImage'] ?? 'images/cat_streetwear.png'), '/')) ?>" alt="<?= $hEsc($cObj['card_alt'] ?? $cObj['card_title'] ?? $cSlug) ?>" loading="lazy">
+                <img src="<?= $hEsc($imgSrc((string) ($cObj['card_image'] ?? $cObj['heroImage'] ?? 'images/cat_streetwear.png'))) ?>" alt="<?= $hEsc($cObj['card_alt'] ?? $cObj['card_title'] ?? $cSlug) ?>" loading="lazy">
               </div>
               <div class="category-card-body">
                 <h3><?= $hEsc($cObj['card_title'] ?? $cObj['title'] ?? $cSlug) ?></h3>

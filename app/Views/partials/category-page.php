@@ -28,6 +28,7 @@ $coreSlugs = ['street-wear', 'sports-wear', 'activewear-gymwear', 'fightwear-mma
 $slugVal = (string) ($categoryData['slug'] ?? '');
 $canonicalUrl = 'https://hasshwears.com/' . (in_array($slugVal, $coreSlugs, true) ? $slugVal . '.php' : 'category/' . $slugVal);
 $waNum = preg_replace('/[^0-9]/', '', (string) ($site['brand']['whatsapp_number'] ?? '923480074374'));
+$catImgSrc = static fn (string $u): string => (str_starts_with($u, 'data:') || str_starts_with($u, 'http://') || str_starts_with($u, 'https://')) ? $u : '/' . ltrim($u, '/');
 $pageTitle = $categoryData['metaTitle'] ?? ($categoryData['title'] . ' Manufacturing | Hassh Wears');
 $h1Text = $categoryData['h1'] ?? $categoryData['title'];
 $ogImage = 'https://hasshwears.com/' . ltrim($categoryData['heroImage'], '/');
@@ -128,7 +129,7 @@ $quoteCategory = $slugToQuoteCategory[$categoryData['slug']] ?? 'streetwear';
   ?>
 
   <main id="main-content">
-    <section class="page-banner" style="background-image: url('<?= htmlspecialchars($categoryData['heroImage'], ENT_QUOTES, 'UTF-8') ?>');">
+    <section class="page-banner" style="background-image: url('<?= htmlspecialchars($catImgSrc((string) $categoryData['heroImage']), ENT_QUOTES, 'UTF-8') ?>');">
       <div class="container page-banner-inner">
         <h1><?= htmlspecialchars($h1Text, ENT_QUOTES, 'UTF-8') ?></h1>
         <div class="breadcrumb">
@@ -148,7 +149,7 @@ $quoteCategory = $slugToQuoteCategory[$categoryData['slug']] ?? 'streetwear';
         <div class="subcat-grid">
           <?php foreach ($categoryData['subcategories'] as $item): ?>
             <div class="subcat-card">
-              <img src="<?= htmlspecialchars($item['image'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($item['alt'], ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
+              <img src="<?= htmlspecialchars($catImgSrc((string) $item['image']), ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($item['alt'], ENT_QUOTES, 'UTF-8') ?>" loading="lazy">
               <div class="subcat-card-body">
                 <h3><?= htmlspecialchars($item['title'], ENT_QUOTES, 'UTF-8') ?></h3>
                 <p><?= htmlspecialchars($item['desc'], ENT_QUOTES, 'UTF-8') ?></p>
