@@ -662,7 +662,7 @@
                 <h3>Custom Apparel Feedback</h3>
                 <p>Sample accuracy &amp; garment finish</p>
               </div>
-              <a href="https://youtube.com/shorts/GuoHYn_kEak?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 1 on YouTube">YouTube &nearr;</a>
+              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Custom%20Apparel%20Feedback%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Custom Apparel Feedback"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>WhatsApp &nearr;</a>
             </div>
           </article>
 
@@ -685,7 +685,7 @@
                 <h3>Production &amp; Fit Review</h3>
                 <p>Cut-and-sew consistency at scale</p>
               </div>
-              <a href="https://youtube.com/shorts/CR59ASzwQ7U?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 2 on YouTube">YouTube &nearr;</a>
+              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Production%20%26%20Fit%20Review%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Production &amp; Fit Review"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>WhatsApp &nearr;</a>
             </div>
           </article>
 
@@ -708,7 +708,7 @@
                 <h3>Brand Delivery Testimonial</h3>
                 <p>Packaging, branding &amp; dispatch</p>
               </div>
-              <a href="https://youtube.com/shorts/9MAopz24_jo?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 3 on YouTube">YouTube &nearr;</a>
+              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Brand%20Delivery%20Testimonial%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Brand Delivery Testimonial"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>WhatsApp &nearr;</a>
             </div>
           </article>
         </div>
