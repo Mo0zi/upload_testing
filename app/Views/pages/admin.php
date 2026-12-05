@@ -507,7 +507,7 @@ if ($activeTab === 'theme' && !isset($_GET['tab'])) {
       <!-- TAB: CUSTOMER QUOTES -->
       <section class="tab-pane <?= $activeTab === 'rfqs' ? 'is-active' : '' ?>" id="tab-rfqs">
         <div class="card">
-          <div class="card-head"><h2>Customer Quote Requests</h2></div>
+          <div class="card-head"><h2>Customer Quotations (Auto-Saved from Quote Form)</h2></div>
           <?php if ($rfqs === []): ?>
             <p style="color:var(--muted);">No quote requests saved yet.</p>
           <?php else: ?>

@@ -54,14 +54,13 @@ final class PageController
             $this->redirectWithError('Too many requests. Please wait an hour before trying again.');
         }
 
-        $category = (string) ($_POST['category'] ?? '');
-        $categories = ['streetwear', 'sportswear', 'activewear', 'fightwear', 'fashionwear', 'casualwear', 'workwear'];
+        $category = preg_replace('/[^a-z0-9\-]/', '', strtolower(trim((string) ($_POST['category'] ?? ''))));
         $quantity = filter_var($_POST['quantity'] ?? null, FILTER_VALIDATE_INT, ['options' => ['min_range' => 10, 'max_range' => 100000]]);
         $rfq = [
             'name' => $this->cleanField($_POST['name'] ?? '', 100),
             'email' => $this->cleanField($_POST['email'] ?? '', 254),
             'phone' => $this->cleanField($_POST['phone'] ?? '', 40),
-            'category' => in_array($category, $categories, true) ? $category : '',
+            'category' => $category,
             'quantity' => $quantity ?: null,
             'details' => $this->cleanField($_POST['details'] ?? '', 3000),
         ];

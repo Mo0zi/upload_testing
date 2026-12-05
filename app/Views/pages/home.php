@@ -627,7 +627,7 @@ $s2 = $slides[2] ?? ['eyebrow' => 'Fashion & Utility Workwear', 'title' => 'Tail
                   <h3><?= $hEsc($rev['title'] ?? '') ?></h3>
                   <p><?= $hEsc($rev['subtitle'] ?? '') ?></p>
                 </div>
-                <a href="https://wa.me/<?= $hEsc($waDigits) ?>?text=<?= rawurlencode('Hi, I watched your ' . ($rev['title'] ?? 'review') . ' video and want to request a quote.') ?>" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about <?= $hEsc($rev['title'] ?? 'Review') ?>"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
+                <a href="https://wa.me/<?= $hEsc($waDigits) ?>?text=<?= rawurlencode('Hi, I watched your ' . ($rev['title'] ?? 'review') . ' video and want to request a quote.') ?>" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about <?= $hEsc($rev['title'] ?? 'Review') ?>"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>YouTube &nearr;</a>
               </div>
             </article>
           <?php endforeach; ?>
