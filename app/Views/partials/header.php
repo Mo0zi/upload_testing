@@ -46,7 +46,7 @@ $activePage = $activePage ?? '';
         <li><a href="<?= $prefix ?>#services" class="nav-link">Customization</a></li>
         <li><a href="<?= $prefix ?>#process" class="nav-link">Process</a></li>
         <li><a href="manufacturing-guide.php" class="nav-link<?= $activePage === 'manufacturing-guide' ? ' active' : '' ?>">Guide</a></li>
-        <li><a href="de-hersteller.php" class="nav-link<?= $activePage === 'de-hersteller' ? ' active' : '' ?>" hreflang="de">DE</a></li>
+        <li><a href="de-hersteller.php" class="nav-link<?= $activePage === 'de-hersteller' ? ' active' : '' ?>">Europe</a></li>
         <li class="nav-mobile-cta"><a href="<?= $prefix ?>#rfq" class="btn btn-primary">Get A Quote</a></li>
       </ul>
     </nav>

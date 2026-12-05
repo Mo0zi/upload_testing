@@ -1,6 +1,6 @@
 <?php
-$pageTitle = 'Bekleidungshersteller & Sportbekleidung Hersteller Pakistan | Hassh Wears';
-$metaDescription = 'Hassh Wears ist Ihr Textilhersteller und Bekleidungshersteller in Sialkot, Pakistan für Private Label Kleidung, Streetwear, Fitnessbekleidung und Trikots ab niedriger MOQ.';
+$pageTitle = 'Custom Apparel & Sportswear Manufacturer for European Brands | Hassh Wears';
+$metaDescription = 'Hassh Wears is a cut-and-sew OEM clothing and sportswear manufacturer in Sialkot, Pakistan supplying private label streetwear, gym wear, and team uniforms to Germany, Austria, Switzerland, and Europe.';
 $canonicalUrl = 'https://hasshwears.com/de-hersteller.php';
 
 $schemaGraph = [
@@ -10,12 +10,12 @@ $schemaGraph = [
             '@type' => 'BreadcrumbList',
             'itemListElement' => [
                 ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://hasshwears.com/'],
-                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Bekleidungshersteller Pakistan', 'item' => $canonicalUrl],
+                ['@type' => 'ListItem', 'position' => 2, 'name' => 'European Brands Export', 'item' => $canonicalUrl],
             ],
         ],
         [
             '@type' => 'Service',
-            'name' => 'Bekleidungshersteller & Private Label Textilproduktion Pakistan',
+            'name' => 'OEM Clothing & Private Label Apparel Manufacturing for European Brands',
             'description' => $metaDescription,
             'url' => $canonicalUrl,
             'provider' => [
@@ -24,25 +24,25 @@ $schemaGraph = [
                 'name' => 'Hassh Wears',
                 'url' => 'https://hasshwears.com/',
             ],
-            'areaServed' => ['DE', 'AT', 'CH', 'EU'],
+            'areaServed' => ['DE', 'AT', 'CH', 'EU', 'GB'],
         ],
         [
             '@type' => 'FAQPage',
             'mainEntity' => [
                 [
                     '@type' => 'Question',
-                    'name' => 'Was ist die Mindestbestellmenge (MOQ) bei Hassh Wears?',
+                    'name' => 'What is the minimum order quantity (MOQ) for European brands?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'Als flexibler Kleidungshersteller in Pakistan bieten wir Kleinserien ab 10–30 Stück pro Modell und Farbe für Startups sowie skalierbare Großproduktionen für europäische Marken.',
+                        'text' => 'As a flexible apparel manufacturer in Pakistan, we offer small-batch trial runs starting from 10 to 30 pieces per style and color for startups, plus scalable bulk production for established European brands.',
                     ],
                 ],
                 [
                     '@type' => 'Question',
-                    'name' => 'Liefert Hassh Wears direkt nach Deutschland, Österreich und in die Schweiz?',
+                    'name' => 'Does Hassh Wears ship directly to Germany, Austria, Switzerland, and the EU?',
                     'acceptedAnswer' => [
                         '@type' => 'Answer',
-                        'text' => 'Ja, wir versenden direkt ab Werk in Sialkot per DHL Express, Luftfracht oder Seefracht inklusive aller Exportdokumente in den gesamten DACH-Raum.',
+                        'text' => 'Yes. We ship factory-direct from Sialkot via DHL Express, air cargo, or sea freight with complete commercial export documentation across Germany, Austria, Switzerland, and the wider EU.',
                     ],
                 ],
             ],
@@ -51,7 +51,7 @@ $schemaGraph = [
 ];
 ?>
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -59,11 +59,8 @@ $schemaGraph = [
   <meta name="description" content="<?= htmlspecialchars($metaDescription, ENT_QUOTES, 'UTF-8') ?>">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>">
-  <link rel="alternate" hreflang="en" href="https://hasshwears.com/">
-  <link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php">
-  <link rel="alternate" hreflang="x-default" href="https://hasshwears.com/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="<?= htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:title" content="<?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?>">
   <meta property="og:description" content="<?= htmlspecialchars($metaDescription, ENT_QUOTES, 'UTF-8') ?>">
@@ -73,7 +70,7 @@ $schemaGraph = [
   <script type="application/ld+json"><?= json_encode($schemaGraph, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <?php
   $isHome = false;
@@ -84,9 +81,9 @@ $schemaGraph = [
   <main id="main-content">
     <section class="page-banner" style="background-image: url('images/stitching2.jpg');">
       <div class="container page-banner-inner">
-        <h1>Bekleidungshersteller &amp; Sportbekleidung Hersteller Pakistan</h1>
+        <h1>OEM Clothing &amp; Sportswear Manufacturer for European Brands</h1>
         <div class="breadcrumb">
-          <a href="/">Startseite</a> / Bekleidungshersteller Pakistan
+          <a href="/">Home</a> / European Brands Export
         </div>
       </div>
     </section>
@@ -94,38 +91,38 @@ $schemaGraph = [
     <section class="section">
       <div class="container">
         <div class="section-header section-header--center">
-          <span class="section-kicker">Textilhersteller Pakistan &bull; Sialkot 51310</span>
-          <h2>Private Label Kleidung Hersteller für Marken in Deutschland, Österreich &amp; Schweiz</h2>
-          <p>Hassh Wears fertigt als direkter Kleidungshersteller in Pakistan maßgeschneiderte Kollektionen nach Ihren Schnittmustern (Cut &amp; Sew) inklusive Webetiketten, Stickerei, Siebdruck und individueller Verpackung.</p>
+          <span class="section-kicker">Garment Factory Pakistan &bull; Sialkot 51310</span>
+          <h2>Private Label Apparel Manufacturing for Germany, Austria, Switzerland &amp; EU</h2>
+          <p>Hassh Wears is a direct cut-and-sew manufacturer in Pakistan producing custom collections built to your exact tech packs &mdash; complete with woven neck labels, embroidery, screen printing, sublimation, and branded packaging.</p>
         </div>
 
         <div class="subcat-grid">
           <a href="street-wear.php" class="subcat-card">
-            <img src="images/cat_streetwear.png" alt="Streetwear Hersteller Pakistan Heavyweight Hoodies">
+            <img src="images/cat_streetwear.png" alt="Streetwear manufacturer Pakistan heavyweight hoodies">
             <div class="subcat-card-body">
-              <h3>Streetwear Hersteller</h3>
-              <p>Heavyweight Hoodies (380&ndash;500 GSM), Oversized T-Shirts, Jogger &amp; Trainingsanzüge.</p>
+              <h3>Streetwear Manufacturing</h3>
+              <p>Heavyweight hoodies (380&ndash;500 GSM), oversized T-shirts, joggers &amp; tracksuits.</p>
             </div>
           </a>
           <a href="sports-wear.php" class="subcat-card">
-            <img src="images/team_jerseys.png" alt="Sportbekleidung und Trikots Hersteller Sialkot">
+            <img src="images/team_jerseys.png" alt="Sportswear and sublimated team uniform manufacturer Sialkot">
             <div class="subcat-card-body">
-              <h3>Sportbekleidung &amp; Trikots Hersteller</h3>
-              <p>Sublimierte Fußball-, Basketball- &amp; Vereins-Trikots sowie Teamwear ab 10 Stück.</p>
+              <h3>Sportswear &amp; Team Uniforms</h3>
+              <p>Sublimated football, basketball &amp; club jerseys plus teamwear starting from 10 pieces.</p>
             </div>
           </a>
           <a href="activewear-gymwear.php" class="subcat-card">
-            <img src="images/leggings_shorts.png" alt="Fitnessbekleidung Hersteller Leggings und Sport-BHs">
+            <img src="images/leggings_shorts.png" alt="Activewear manufacturer gym leggings and sports bras">
             <div class="subcat-card-body">
-              <h3>Fitnessbekleidung Hersteller</h3>
-              <p>Blickdichte Gym-Leggings, Sport-BHs, Kompressionsshirts &amp; Yoga-Sets.</p>
+              <h3>Activewear &amp; Gym Wear</h3>
+              <p>Squat-proof gym leggings, sports bras, compression tops &amp; yoga sets.</p>
             </div>
           </a>
           <a href="fightwear-mma.php" class="subcat-card">
-            <img src="images/cat_fightwear.png" alt="Kampfsport und MMA Bekleidung Hersteller Pakistan">
+            <img src="images/cat_fightwear.png" alt="Fightwear and MMA clothing manufacturer Pakistan">
             <div class="subcat-card-body">
-              <h3>Fightwear &amp; Arbeitskleidung</h3>
-              <p>Custom Rashguards, MMA Shorts, Boxhosen sowie Workwear &amp; Berufsbekleidung.</p>
+              <h3>Fightwear &amp; Workwear</h3>
+              <p>Custom rash guards, MMA shorts, boxing trunks plus industrial &amp; hi-vis workwear.</p>
             </div>
           </a>
         </div>
@@ -135,33 +132,33 @@ $schemaGraph = [
     <section class="section section-alt">
       <div class="container" style="max-width: 900px;">
         <div class="section-header section-header--center">
-          <span class="section-kicker">Warum Hassh Wears</span>
-          <h2>Direkte Produktion ab Fabrik in Sialkot</h2>
+          <span class="section-kicker">Why Hassh Wears</span>
+          <h2>Factory-Direct Production from Sialkot to Europe</h2>
         </div>
         <div class="specs-table-wrap">
           <table class="specs-table">
             <thead>
               <tr>
-                <th>Leistung</th>
-                <th>Details für DACH-Marken</th>
+                <th>Service</th>
+                <th>Details for European &amp; DACH Brands</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Mindestbestellmenge (MOQ)</td>
-                <td>Ab 10 Stück (Testserie) bis 30+ Stück Serienfertigung pro Modell</td>
+                <td>Minimum Order Quantity (MOQ)</td>
+                <td>From 10 pieces (trial batch) to 30+ pieces bulk production per style</td>
               </tr>
               <tr>
-                <td>Musterproduktion</td>
-                <td>Vorproduktionsmuster (Proto &amp; PP Sample) innerhalb von 7&ndash;10 Tagen</td>
+                <td>Sample Turnaround</td>
+                <td>Proto &amp; pre-production samples dispatched within 7&ndash;10 days</td>
               </tr>
               <tr>
-                <td>Veredelung &amp; Branding</td>
-                <td>3D-Stickerei, Siebdruck, Sublimation, gewebte Etiketten &amp; Polybeutel</td>
+                <td>Decoration &amp; Branding</td>
+                <td>3D embroidery, screen printing, sublimation, woven labels &amp; custom polybags</td>
               </tr>
               <tr>
-                <td>Versand nach Europa</td>
-                <td>Tür-zu-Tür Lieferung per DHL Express, Luftfracht oder Seefracht</td>
+                <td>Shipping to Europe</td>
+                <td>Door-to-door delivery via DHL Express, air freight, or sea freight</td>
               </tr>
             </tbody>
           </table>
@@ -172,12 +169,12 @@ $schemaGraph = [
     <section class="cta-band">
       <div class="container cta-band-inner">
         <div>
-          <h2>Angebot als Bekleidungshersteller anfordern</h2>
-          <p>Senden Sie Ihr Tech Pack oder Ihre Produktideen für ein unverbindliches Angebot innerhalb von 12 Stunden.</p>
+          <h2>Request Your European Export Factory Quote</h2>
+          <p>Send your tech pack or product requirements for a detailed factory quote within 12 hours.</p>
         </div>
         <div class="cta-band-actions">
-          <a href="/#rfq" class="btn btn-primary">Angebot Anfordern</a>
-          <a href="https://wa.me/923480074374" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp Kontakt</a>
+          <a href="/#rfq" class="btn btn-primary">Request Quote</a>
+          <a href="https://wa.me/923480074374" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp Us</a>
         </div>
       </div>
     </section>

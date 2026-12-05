@@ -20,9 +20,6 @@
   <meta name="twitter:image" content="https://hasshwears.com/images/cat_streetwear.png">
   <meta name="google-site-verification" content="35prNkPyF78oWivRJtRWPLqUvDKV8KqBThQBHhaRxtI" />
   <link rel="canonical" href="https://hasshwears.com/">
-  <link rel="alternate" hreflang="en" href="https://hasshwears.com/">
-  <link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php">
-  <link rel="alternate" hreflang="x-default" href="https://hasshwears.com/">
   <link rel="preload" as="image" href="images/stitching2.jpg">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <link rel="stylesheet" href="index.css">
@@ -311,7 +308,7 @@
             Hassh Wears is a full-service OEM clothing manufacturer and private label apparel factory in Sialkot, Pakistan. As a dedicated clothing manufacturing partner for startups, independent labels, sports clubs, and wholesale buyers in the US, UK, and Europe, we manage every stage in-house &mdash; from textile sourcing and pattern grading to embroidery, screen printing, woven labels, and custom packaging.
           </p>
           <p>
-            Whether you need small-batch clothing production starting from 10&ndash;30 pieces or scaled factory runs, our team validates your GSM, fit tolerances, and pre-production sample before bulk cutting begins. New to launching a line? Read our <a href="manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">Apparel Manufacturing &amp; GSM Guide</a> or view our <a href="de-hersteller.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">German Bekleidungshersteller overview</a>.
+            Whether you need small-batch clothing production starting from 10&ndash;30 pieces or scaled factory runs, our team validates your GSM, fit tolerances, and pre-production sample before bulk cutting begins. New to launching a line? Read our <a href="manufacturing-guide.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">Apparel Manufacturing &amp; GSM Guide</a> or view our <a href="de-hersteller.php" style="color:var(--red-primary);text-decoration:underline;font-weight:600;">European &amp; DACH export overview</a>.
           </p>
 
           <ul class="check-list">
@@ -662,7 +659,7 @@
                 <h3>Custom Apparel Feedback</h3>
                 <p>Sample accuracy &amp; garment finish</p>
               </div>
-              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Custom%20Apparel%20Feedback%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Custom Apparel Feedback"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>WhatsApp &nearr;</a>
+              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Custom%20Apparel%20Feedback%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Custom Apparel Feedback"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
             </div>
           </article>
 
@@ -685,7 +682,7 @@
                 <h3>Production &amp; Fit Review</h3>
                 <p>Cut-and-sew consistency at scale</p>
               </div>
-              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Production%20%26%20Fit%20Review%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Production &amp; Fit Review"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>WhatsApp &nearr;</a>
+              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Production%20%26%20Fit%20Review%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Production &amp; Fit Review"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
             </div>
           </article>
 
@@ -708,7 +705,7 @@
                 <h3>Brand Delivery Testimonial</h3>
                 <p>Packaging, branding &amp; dispatch</p>
               </div>
-              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Brand%20Delivery%20Testimonial%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Brand Delivery Testimonial"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>WhatsApp &nearr;</a>
+              <a href="https://wa.me/923480074374?text=Hi%2C%20I%20watched%20your%20Brand%20Delivery%20Testimonial%20video%20and%20want%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Chat on WhatsApp about Brand Delivery Testimonial"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Youtube &nearr;</a>
             </div>
           </article>
         </div>

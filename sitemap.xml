@@ -6,9 +6,6 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hasshwears.com/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hasshwears.com/" />
   </url>
   <url>
     <loc>https://hasshwears.com/street-wear.php</loc>
@@ -57,9 +54,6 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hasshwears.com/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://hasshwears.com/de-hersteller.php" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://hasshwears.com/" />
   </url>
   <url>
     <loc>https://hasshwears.com/privacy-policy.php</loc>

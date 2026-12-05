@@ -44,7 +44,7 @@
         <li><a href="/#process">Production Process</a></li>
         <li><a href="/#reviews">Client Reviews</a></li>
         <li><a href="/#rfq">Request A Quote</a></li>
-        <li><a href="de-hersteller.php" hreflang="de">Bekleidungshersteller (DE)</a></li>
+        <li><a href="de-hersteller.php">European Brands Export</a></li>
       </ul>
     </div>
 
