@@ -10,9 +10,9 @@ $categoryData = [
     'introTitle' => 'Custom Fightwear, Grappling Shorts &amp; Rash Guard Production',
     'introDesc' => 'Private label fightwear and custom combat sports apparel built for MMA gyms, BJJ academies, and fight brands &mdash; reinforced split-seam fight shorts, 4-way stretch rash guards, and satin boxing trunks.',
     'subcategories' => [
-        ['image' => 'images/training_tops.png', 'alt' => 'Custom compression rash guards for MMA and BJJ', 'title' => 'Custom Rash Guards', 'desc' => 'Long- &amp; short-sleeve 240 GSM sublimated IBJJF/no-gi compression'],
-        ['image' => 'images/team_jerseys.png', 'alt' => 'Custom sublimated MMA shorts and grappling shorts', 'title' => 'MMA &amp; Grappling Shorts', 'desc' => '4-way stretch flex panels, velcro hook-and-loop &amp; internal drawcords'],
-        ['image' => 'images/leggings_shorts.png', 'alt' => 'BJJ compression spats and kickboxing shorts', 'title' => 'Kickboxing &amp; Fight Spats', 'desc' => 'Thai/kickboxing satin shorts and reinforced grappling tights'],
+        ['image' => 'images/fw_rash_guards.png', 'alt' => 'Custom compression rash guards for MMA and BJJ', 'title' => 'Custom Rash Guards', 'desc' => 'Long- &amp; short-sleeve 240 GSM sublimated IBJJF/no-gi compression'],
+        ['image' => 'images/fw_mma_shorts.png', 'alt' => 'Custom sublimated MMA shorts and grappling shorts', 'title' => 'MMA &amp; Grappling Shorts', 'desc' => '4-way stretch flex panels, velcro hook-and-loop &amp; internal drawcords'],
+        ['image' => 'images/fw_fight_spats.png', 'alt' => 'BJJ compression spats and kickboxing shorts', 'title' => 'Kickboxing &amp; Fight Spats', 'desc' => 'Thai/kickboxing satin shorts and reinforced grappling tights'],
         ['image' => 'images/tracksuits_warmups.png', 'alt' => 'Custom boxing robes, walkout hoodies and gym warm-ups', 'title' => 'Boxing &amp; Walkout Kits', 'desc' => 'Satin boxing shorts, ring jackets, and team corner tracksuits'],
     ],
     'capabilities' => [

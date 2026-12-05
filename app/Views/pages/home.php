@@ -192,7 +192,7 @@
                 <h2>Custom Sportswear &amp; Activewear Manufacturer</h2>
                 <p>Performance-driven sublimated team uniforms, compression leggings, gym wear, MMA shorts, and rash guards stitched with 4-needle flatlock seams.</p>
                 <div class="hero-cta-group">
-                  <a href="#rfq" class="btn btn-primary">Request Sample Run</a>
+                  <a href="#rfq" class="btn btn-primary" data-quote-category="sportswear" data-quote-qty="10">Request Sample Run</a>
                   <a href="sports-wear.php" class="btn btn-outline-light">Explore Sportswear</a>
                 </div>
               </div>
@@ -372,7 +372,7 @@
 
           <a href="activewear-gymwear.php" class="category-card" id="cat-activewear">
             <div class="category-card-media">
-              <img src="images/leggings_shorts.png" alt="Private label gym wear, leggings, sports bras and activewear manufacturer" loading="lazy">
+              <img src="images/cat_activewear.png" alt="Private label gym wear, leggings, sports bras and activewear manufacturer" loading="lazy">
             </div>
             <div class="category-card-body">
               <h3>Activewear &amp; Gym Wear</h3>
@@ -470,7 +470,7 @@
             <div class="capability-body">
               <h3>Custom Embroidery</h3>
               <p>Flat, 3D puff, chenille patches, and chain-stitch embroidery run on multi-head industrial Tajima machines.</p>
-              <a href="#rfq">Inquire about embroidery &rarr;</a>
+              <a href="#rfq-form-container" data-quote-service="embroidery">Inquire about embroidery &rarr;</a>
             </div>
           </article>
 
@@ -481,7 +481,7 @@
             <div class="capability-body">
               <h3>Screen Printing</h3>
               <p>Plastisol, water-based, discharge, puff, and crackle ink prints cured for wash fastness on heavy fleece and tees.</p>
-              <a href="#rfq">Inquire about screen print &rarr;</a>
+              <a href="#rfq-form-container" data-quote-service="print">Inquire about screen print &rarr;</a>
             </div>
           </article>
 
@@ -492,7 +492,7 @@
             <div class="capability-body">
               <h3>Sublimation &amp; Heat Transfer</h3>
               <p>Full-bleed dye sublimation for polyester sportswear alongside silicone, reflective, and DTF heat transfers.</p>
-              <a href="#rfq">Inquire about sublimation &rarr;</a>
+              <a href="#rfq-form-container" data-quote-service="sublimation">Inquire about sublimation &rarr;</a>
             </div>
           </article>
 
@@ -503,7 +503,7 @@
             <div class="capability-body">
               <h3>Pattern Making &amp; Grading</h3>
               <p>Custom silhouettes drafted from your tech pack or reference garment and graded across XS&ndash;3XL size runs.</p>
-              <a href="#rfq">Inquire about patterns &rarr;</a>
+              <a href="#rfq-form-container" data-quote-service="patterns">Inquire about patterns &rarr;</a>
             </div>
           </article>
 
@@ -514,7 +514,7 @@
             <div class="capability-body">
               <h3>Private Labeling</h3>
               <p>Damask woven neck labels, satin care labels, neck taping, custom embossed buttons, and die-cut hang tags.</p>
-              <a href="#rfq">Inquire about labeling &rarr;</a>
+              <a href="#rfq-form-container" data-quote-service="label">Inquire about labeling &rarr;</a>
             </div>
           </article>
 
@@ -525,7 +525,7 @@
             <div class="capability-body">
               <h3>Custom Packaging</h3>
               <p>Branded zipper bags, biodegradable mailers, barcode stickers, and export cartons ready for fulfillment centers.</p>
-              <a href="#rfq">Inquire about packaging &rarr;</a>
+              <a href="#rfq-form-container" data-quote-service="packaging">Inquire about packaging &rarr;</a>
             </div>
           </article>
         </div>
@@ -742,8 +742,8 @@
       <div class="container">
         <div class="section-header section-header--center">
           <span class="section-kicker">Start Your Production Order</span>
-          <h2>MOQ Estimator &amp; Request For Quote</h2>
-          <p>Configure your estimated order run on the left and submit your project specs for a factory quote within 12 hours.</p>
+          <h2>MOQ Estimator &amp; Direct WhatsApp Quote</h2>
+          <p>Select your product category, quantity, and customizations below&mdash;every quote request goes straight to our WhatsApp production desk.</p>
         </div>
 
         <div class="rfq-grid">
@@ -752,30 +752,48 @@
             <div class="form-group">
               <label class="form-label" for="calc-category">Garment Category</label>
               <select class="form-control" id="calc-category">
-                <option value="streetwear">Streetwear (Hoodies / Sweats)</option>
+                <option value="streetwear">Streetwear (Hoodies / Tees / Cargos)</option>
+                <option value="sportswear">Sportswear &amp; Teamwear (Jerseys / Tracksuits)</option>
+                <option value="activewear">Activewear &amp; Gym Wear (Leggings / Sports Bras)</option>
+                <option value="fightwear">Fightwear &amp; MMA (Rash Guards / MMA Shorts)</option>
                 <option value="fashionwear">Fashion Wear (Dresses / Co-ords)</option>
-                <option value="casualwear">Casual Wear (Polos / Tees)</option>
-                <option value="sportswear">Sportswear (Jerseys / Leggings)</option>
                 <option value="workwear">Workwear (Cargos / Uniforms)</option>
+                <option value="casualwear">Casual Wear (Polos / Tees)</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label class="form-label" for="calc-quantity">Quantity (Minimum 30 pcs)</label>
-              <input type="number" class="form-control" id="calc-quantity" min="30" value="30">
+              <label class="form-label" for="calc-quantity">Quantity (10+ pcs Trial / 30+ Bulk)</label>
+              <input type="number" class="form-control" id="calc-quantity" min="10" value="30">
+              <div class="moq-chips" aria-label="Quick quantity presets">
+                <button type="button" class="moq-chip" data-qty="10">10 pcs</button>
+                <button type="button" class="moq-chip is-active" data-qty="30">30 pcs</button>
+                <button type="button" class="moq-chip" data-qty="50">50 pcs</button>
+                <button type="button" class="moq-chip" data-qty="100">100 pcs</button>
+                <button type="button" class="moq-chip" data-qty="300">300+ pcs</button>
+              </div>
             </div>
 
             <div class="form-group">
               <span class="form-label">Customizations Needed</span>
               <div class="checkbox-grid">
                 <label class="checkbox-item">
-                  <input type="checkbox" id="custom-print" checked> Custom Print
+                  <input type="checkbox" id="custom-print" data-custom-label="Custom Print" checked> Custom Print
                 </label>
                 <label class="checkbox-item">
-                  <input type="checkbox" id="custom-embroid"> Custom Embroidery
+                  <input type="checkbox" id="custom-embroid" data-custom-label="Custom Embroidery"> Custom Embroidery
                 </label>
                 <label class="checkbox-item">
-                  <input type="checkbox" id="custom-label" checked> Custom Labels
+                  <input type="checkbox" id="custom-sublimation" data-custom-label="Sublimation"> Sublimation
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" id="custom-label" data-custom-label="Custom Labels" checked> Custom Labels
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" id="custom-patterns" data-custom-label="Pattern Grading"> Pattern Grading
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" id="custom-packaging" data-custom-label="Custom Packaging"> Custom Packaging
                 </label>
               </div>
             </div>
@@ -785,7 +803,10 @@
                 <span>Selected Run Size:</span>
                 <span class="estimator-value" id="est-moq">30 pcs</span>
               </div>
-              <button type="button" class="btn btn-primary" style="width: 100%;" id="btn-apply-estimate">Apply Estimate to RFQ Form</button>
+              <div class="estimator-actions">
+                <button type="button" class="btn btn-primary" id="btn-apply-estimate">Apply to Quote Form</button>
+                <a href="https://wa.me/923480074374" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="btn-estimator-whatsapp">Send Estimate on WhatsApp</a>
+              </div>
             </div>
           </div>
 
@@ -793,11 +814,41 @@
             <h3>Request an Instant Bulk Quote</h3>
             <form id="rfq-form" method="POST" action="rfq">
               <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($csrfToken, ENT_QUOTES, 'UTF-8') ?>">
-              <input type="hidden" name="category" id="rfq-category" value="streetwear">
-              <input type="hidden" name="quantity" id="rfq-quantity" value="10">
               <div class="form-honeypot" aria-hidden="true">
                 <label for="rfq-website">Website</label>
                 <input type="text" name="website" id="rfq-website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="quote-selection-box" id="quote-selection-box" aria-label="Quote selection options">
+                <div class="quote-selection-head">
+                  <strong>Quote Selection</strong>
+                  <span class="quote-selection-badge" id="quote-selection-badge">30 pcs</span>
+                </div>
+                <div class="quote-selection-controls">
+                  <div class="form-group">
+                    <label class="form-label" for="rfq-category">Category</label>
+                    <select class="form-control" name="category" id="rfq-category" required>
+                      <option value="streetwear">Streetwear (Hoodies / Tees / Cargos)</option>
+                      <option value="sportswear">Sportswear &amp; Teamwear (Jerseys / Tracksuits)</option>
+                      <option value="activewear">Activewear &amp; Gym Wear (Leggings / Sports Bras)</option>
+                      <option value="fightwear">Fightwear &amp; MMA (Rash Guards / MMA Shorts)</option>
+                      <option value="fashionwear">Fashion Wear (Dresses / Co-ords)</option>
+                      <option value="workwear">Workwear (Cargos / Uniforms)</option>
+                      <option value="casualwear">Casual Wear (Polos / Tees)</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="rfq-quantity">Quantity (pcs)</label>
+                    <input type="number" class="form-control" name="quantity" id="rfq-quantity" min="10" max="100000" value="30" required>
+                  </div>
+                </div>
+                <div class="quote-selection-tags-wrap">
+                  <span class="quote-selection-tags-label">Selected Customizations:</span>
+                  <div class="quote-selection-tags" id="quote-selection-tags">
+                    <span class="quote-tag">Custom Print</span>
+                    <span class="quote-tag">Custom Labels</span>
+                  </div>
+                </div>
               </div>
 
               <div class="form-group">
@@ -820,7 +871,13 @@
                 <textarea class="form-control" name="details" id="rfq-details" rows="4" required maxlength="3000" placeholder="Mention garment style, fabric GSM, print or embroidery placement, sizing breakdown, or attachable notes..."></textarea>
               </div>
 
-              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit RFQ Request</button>
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%;" id="btn-submit-rfq">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.477 2 12c0 1.884.52 3.654 1.423 5.176L2.04 21.724a.5.5 0 00.636.636l4.548-1.383A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm.05 18.25c-1.573 0-3.094-.416-4.44-1.207a.5.5 0 00-.472-.036l-2.9.883.883-2.9a.5.5 0 00-.036-.472c-.791-1.346-1.207-2.867-1.207-4.44 0-4.825 3.925-8.75 8.75-8.75s8.75 3.925 8.75 8.75-3.925 8.75-8.75 8.75z"/>
+                </svg>
+                Send Quote Directly on WhatsApp
+              </button>
+              <div class="quote-whatsapp-status" id="rfq-whatsapp-status" role="status" hidden></div>
             </form>
           </div>
         </div>

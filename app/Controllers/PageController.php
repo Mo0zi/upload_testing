@@ -38,7 +38,7 @@ final class PageController
         }
 
         $category = (string) ($_POST['category'] ?? '');
-        $categories = ['streetwear', 'fashionwear', 'casualwear', 'sportswear', 'workwear'];
+        $categories = ['streetwear', 'sportswear', 'activewear', 'fightwear', 'fashionwear', 'casualwear', 'workwear'];
         $quantity = filter_var($_POST['quantity'] ?? null, FILTER_VALIDATE_INT, ['options' => ['min_range' => 10, 'max_range' => 100000]]);
         $rfq = [
             'name' => $this->cleanField($_POST['name'] ?? '', 100),

@@ -5,15 +5,15 @@ $categoryData = [
     'h1' => 'Custom Activewear & Gym Wear Manufacturer in Pakistan',
     'metaTitle' => 'Activewear, Gym Wear & Leggings Manufacturer Pakistan | Hassh Wears',
     'metaDescription' => 'Hassh Wears is a private label activewear and gym wear manufacturer in Pakistan producing custom leggings, sports bras, compression wear, yoga sets, and workout clothes with low MOQs.',
-    'heroImage' => 'images/cat_sportswear.png',
+    'heroImage' => 'images/cat_activewear.png',
     'introKicker' => 'Gym Wear &amp; Fitness Apparel &bull; Sialkot, Pakistan',
     'introTitle' => 'Private Label Gym Clothing, Leggings &amp; Compression Wear',
     'introDesc' => 'Squat-proof nylon-spandex leggings, high-support sports bras, yoga wear, gym shorts, and compression training apparel engineered with 4-way stretch and chafe-free flatlock seams.',
     'subcategories' => [
-        ['image' => 'images/leggings_shorts.png', 'alt' => 'Custom gym leggings and 2-in-1 workout shorts manufacturer', 'title' => 'Leggings &amp; Yoga Wear', 'desc' => 'High-waisted squat-proof leggings, scrunch-bum &amp; yoga sets'],
-        ['image' => 'images/training_tops.png', 'alt' => 'Custom compression wear and gym tops manufacturer', 'title' => 'Compression &amp; Gym Tops', 'desc' => 'Base-layer compression shirts, fitted tanks &amp; seamless tops'],
+        ['image' => 'images/aw_leggings_yoga.png', 'alt' => 'Custom gym leggings and yoga wear manufacturer', 'title' => 'Leggings &amp; Yoga Wear', 'desc' => 'High-waisted squat-proof leggings, scrunch-bum &amp; yoga sets'],
+        ['image' => 'images/aw_compression_tops.png', 'alt' => 'Custom compression wear and gym tops manufacturer', 'title' => 'Compression &amp; Gym Tops', 'desc' => 'Base-layer compression shirts, fitted tanks &amp; seamless tops'],
         ['image' => 'images/tracksuits_warmups.png', 'alt' => 'Custom fitness warm-ups and workout tracksuits', 'title' => 'Gym Hoodies &amp; Tracksuits', 'desc' => 'Pump covers, cropped zip jackets &amp; performance joggers'],
-        ['image' => 'images/printing.png', 'alt' => 'Custom silicone and heat transfer activewear branding', 'title' => 'Sports Bras &amp; Shorts', 'desc' => 'Racerback sports bras, double-layered gym shorts &amp; sets'],
+        ['image' => 'images/aw_sports_bras_shorts.png', 'alt' => 'Custom sports bras and gym shorts manufacturer', 'title' => 'Sports Bras &amp; Shorts', 'desc' => 'Racerback sports bras, double-layered gym shorts &amp; sets'],
     ],
     'capabilities' => [
         [

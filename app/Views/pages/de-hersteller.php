@@ -122,7 +122,7 @@ $schemaGraph = [
             </div>
           </a>
           <a href="fightwear-mma.php" class="subcat-card">
-            <img src="images/training_tops.png" alt="Kampfsport und MMA Bekleidung Hersteller Pakistan">
+            <img src="images/cat_fightwear.png" alt="Kampfsport und MMA Bekleidung Hersteller Pakistan">
             <div class="subcat-card-body">
               <h3>Fightwear &amp; Arbeitskleidung</h3>
               <p>Custom Rashguards, MMA Shorts, Boxhosen sowie Workwear &amp; Berufsbekleidung.</p>

@@ -130,53 +130,222 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // MOQ estimator -> RFQ form sync
+  // MOQ estimator <-> Quote Selection Box <-> Direct WhatsApp
+  const WHATSAPP_NUMBER = '923480074374';
   const calcCategory = document.getElementById('calc-category');
   const calcQuantity = document.getElementById('calc-quantity');
-  const customPrint = document.getElementById('custom-print');
-  const customEmbroid = document.getElementById('custom-embroid');
-  const customLabel = document.getElementById('custom-label');
+  const customCheckboxes = Array.from(document.querySelectorAll('[data-custom-label]'));
+  const moqChips = Array.from(document.querySelectorAll('.moq-chip[data-qty]'));
   const estMoq = document.getElementById('est-moq');
   const btnApplyEstimate = document.getElementById('btn-apply-estimate');
+  const btnEstimatorWhatsapp = document.getElementById('btn-estimator-whatsapp');
+  const rfqForm = document.getElementById('rfq-form');
   const rfqDetails = document.getElementById('rfq-details');
   const rfqCategory = document.getElementById('rfq-category');
   const rfqQuantity = document.getElementById('rfq-quantity');
+  const rfqName = document.getElementById('rfq-name');
+  const rfqEmail = document.getElementById('rfq-email');
+  const rfqPhone = document.getElementById('rfq-phone');
+  const quoteSelectionBadge = document.getElementById('quote-selection-badge');
+  const quoteSelectionTags = document.getElementById('quote-selection-tags');
+  const rfqWhatsappStatus = document.getElementById('rfq-whatsapp-status');
 
-  const syncEstimate = () => {
-    if (!calcCategory || !calcQuantity) return;
-    const quantity = Math.max(10, parseInt(calcQuantity.value, 10) || 10);
-    if (estMoq) estMoq.textContent = `${quantity} pcs`;
-    if (rfqCategory) rfqCategory.value = calcCategory.value;
-    if (rfqQuantity) rfqQuantity.value = String(quantity);
+  const getSelectedCustomizations = () =>
+    customCheckboxes.filter(cb => cb.checked).map(cb => cb.dataset.customLabel);
+
+  const getCategoryLabel = () => {
+    const select = rfqCategory || calcCategory;
+    if (!select) return 'Custom Apparel';
+    return select.options[select.selectedIndex]?.text || select.value;
   };
 
-  if (calcCategory && calcQuantity) {
-    [calcCategory, calcQuantity, customPrint, customEmbroid, customLabel]
-      .filter(Boolean)
-      .forEach(el => {
-        el.addEventListener('input', syncEstimate);
-        el.addEventListener('change', syncEstimate);
+  const getQuantity = () => {
+    const raw = rfqQuantity?.value || calcQuantity?.value || '30';
+    return Math.max(10, parseInt(raw, 10) || 10);
+  };
+
+  const buildWhatsAppUrl = includeContact => {
+    const qty = getQuantity();
+    const categoryLabel = getCategoryLabel();
+    const customs = getSelectedCustomizations();
+    const lines = [
+      'Hello Hassh Wears, I would like to request a quote:',
+      '',
+      '*Quote Selection*',
+      `- Category: ${categoryLabel}`,
+      `- Quantity: ${qty} pcs`,
+      `- Customizations: ${customs.length ? customs.join(', ') : 'None specified'}`,
+    ];
+
+    if (includeContact) {
+      const name = rfqName?.value.trim() || '';
+      const email = rfqEmail?.value.trim() || '';
+      const phone = rfqPhone?.value.trim() || '';
+      const details = rfqDetails?.value.trim() || '';
+      lines.push(
+        '',
+        '*Contact & Project Specs*',
+        `- Name: ${name}`,
+        `- Email: ${email}`,
+        `- Phone / WhatsApp: ${phone || 'Not provided'}`,
+        `- Details: ${details}`
+      );
+    }
+
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
+  };
+
+  const renderQuoteState = source => {
+    const rawVal = source === 'rfq' ? rfqQuantity?.value : calcQuantity?.value;
+    const qty = Math.max(10, parseInt(rawVal || '30', 10) || 10);
+    const catVal = (source === 'rfq' ? rfqCategory?.value : calcCategory?.value) || 'streetwear';
+
+    if (calcCategory && calcCategory.value !== catVal) calcCategory.value = catVal;
+    if (rfqCategory && rfqCategory.value !== catVal) rfqCategory.value = catVal;
+    if (calcQuantity && source !== 'calc') calcQuantity.value = String(qty);
+    if (rfqQuantity && source !== 'rfq') rfqQuantity.value = String(qty);
+
+    if (estMoq) estMoq.textContent = `${qty} pcs`;
+    if (quoteSelectionBadge) quoteSelectionBadge.textContent = `${qty} pcs`;
+
+    moqChips.forEach(chip => {
+      chip.classList.toggle('is-active', Number(chip.dataset.qty) === qty);
+    });
+
+    if (quoteSelectionTags) {
+      const customs = getSelectedCustomizations();
+      quoteSelectionTags.innerHTML = '';
+      if (customs.length === 0) {
+        const emptyTag = document.createElement('span');
+        emptyTag.className = 'quote-tag quote-tag--muted';
+        emptyTag.textContent = 'No customizations selected';
+        quoteSelectionTags.appendChild(emptyTag);
+      } else {
+        customs.forEach(label => {
+          const tag = document.createElement('span');
+          tag.className = 'quote-tag';
+          tag.textContent = label;
+          quoteSelectionTags.appendChild(tag);
+        });
+      }
+    }
+
+    if (btnEstimatorWhatsapp) {
+      btnEstimatorWhatsapp.href = buildWhatsAppUrl(false);
+    }
+  };
+
+  if (calcCategory || rfqCategory) {
+    calcCategory?.addEventListener('change', () => renderQuoteState('calc'));
+    calcQuantity?.addEventListener('input', () => renderQuoteState('calc'));
+    calcQuantity?.addEventListener('change', () => renderQuoteState('calc'));
+
+    rfqCategory?.addEventListener('change', () => renderQuoteState('rfq'));
+    rfqQuantity?.addEventListener('input', () => renderQuoteState('rfq'));
+    rfqQuantity?.addEventListener('change', () => renderQuoteState('rfq'));
+
+    customCheckboxes.forEach(cb => cb.addEventListener('change', () => renderQuoteState('calc')));
+
+    moqChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        if (calcQuantity) calcQuantity.value = chip.dataset.qty || '30';
+        if (rfqQuantity) rfqQuantity.value = chip.dataset.qty || '30';
+        renderQuoteState('calc');
       });
-    syncEstimate();
+    });
+
+    // Pre-select category from URL query (?category=fightwear)
+    const params = new URLSearchParams(window.location.search);
+    const urlCat = params.get('category');
+    if (urlCat && rfqCategory && Array.from(rfqCategory.options).some(opt => opt.value === urlCat)) {
+      rfqCategory.value = urlCat;
+      if (calcCategory) calcCategory.value = urlCat;
+    }
+
+    renderQuoteState('calc');
   }
 
-  if (btnApplyEstimate && rfqDetails && calcCategory && calcQuantity) {
+  if (btnApplyEstimate && rfqDetails) {
     btnApplyEstimate.addEventListener('click', () => {
-      syncEstimate();
-      const qty = Math.max(10, parseInt(calcQuantity.value, 10) || 10);
-      const catName = calcCategory.options[calcCategory.selectedIndex].text;
+      renderQuoteState('calc');
+      const qty = getQuantity();
+      const catName = getCategoryLabel();
+      const customs = getSelectedCustomizations();
       const lines = [
         'Estimate Details:',
         `- Category: ${catName}`,
         `- Quantity: ${qty} pcs`,
-        `- Custom Print: ${customPrint?.checked ? 'Yes' : 'No'}`,
-        `- Custom Embroidery: ${customEmbroid?.checked ? 'Yes' : 'No'}`,
-        `- Custom Labels: ${customLabel?.checked ? 'Yes' : 'No'}`,
+        `- Customizations: ${customs.length ? customs.join(', ') : 'None specified'}`,
         '',
         'Please share pricing and sample timeline.'
       ];
       rfqDetails.value = lines.join('\n');
       document.getElementById('rfq-form-container')?.scrollIntoView({ behavior: 'smooth' });
+      rfqName?.focus();
+    });
+  }
+
+  // Pre-fill Quote Selection Box from hero / service inquiry links
+  const serviceCheckboxMap = {
+    print: document.getElementById('custom-print'),
+    embroidery: document.getElementById('custom-embroid'),
+    sublimation: document.getElementById('custom-sublimation'),
+    label: document.getElementById('custom-label'),
+    patterns: document.getElementById('custom-patterns'),
+    packaging: document.getElementById('custom-packaging'),
+  };
+
+  document.querySelectorAll('[data-quote-category], [data-quote-service]').forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const cat = trigger.getAttribute('data-quote-category');
+      const qty = trigger.getAttribute('data-quote-qty');
+      const service = trigger.getAttribute('data-quote-service');
+
+      if (cat && rfqCategory && Array.from(rfqCategory.options).some(opt => opt.value === cat)) {
+        rfqCategory.value = cat;
+      }
+      if (qty && rfqQuantity) {
+        rfqQuantity.value = qty;
+      }
+      if (service && serviceCheckboxMap[service]) {
+        serviceCheckboxMap[service].checked = true;
+      }
+      renderQuoteState('rfq');
+    });
+  });
+
+  // Route every filled quote form submission directly to WhatsApp
+  if (rfqForm) {
+    rfqForm.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!rfqForm.reportValidity()) return;
+
+      renderQuoteState('rfq');
+      const waUrl = buildWhatsAppUrl(true);
+
+      // Keep server-side RFQ log in background without blocking WhatsApp redirect
+      fetch(rfqForm.action || 'rfq', {
+        method: 'POST',
+        body: new FormData(rfqForm),
+        keepalive: true,
+      }).catch(() => { });
+
+      const opened = window.open(waUrl, '_blank', 'noopener,noreferrer');
+      if (!opened) {
+        window.location.href = waUrl;
+      }
+
+      if (rfqWhatsappStatus) {
+        rfqWhatsappStatus.hidden = false;
+        rfqWhatsappStatus.innerHTML = '';
+        const text = document.createTextNode('Your quote details are ready on WhatsApp. ');
+        const link = document.createElement('a');
+        link.href = waUrl;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'Open WhatsApp chat now →';
+        rfqWhatsappStatus.append(text, link);
+      }
     });
   }
 

@@ -1274,6 +1274,138 @@ button {
   margin-bottom: 18px;
 }
 
+.moq-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.moq-chip {
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-alt);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.moq-chip:hover,
+.moq-chip.is-active {
+  background: var(--red-primary);
+  border-color: var(--red-primary);
+  color: #ffffff;
+}
+
+.estimator-actions {
+  display: grid;
+  gap: 10px;
+}
+
+.estimator-actions .btn {
+  width: 100%;
+}
+
+.quote-selection-box {
+  background: var(--bg-alt);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--red-primary);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.quote-selection-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.quote-selection-head strong {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  color: var(--text-primary);
+}
+
+.quote-selection-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--red-tint);
+  color: var(--red-primary);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.quote-selection-controls {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 12px;
+}
+
+.quote-selection-controls .form-group {
+  margin-bottom: 12px;
+}
+
+.quote-selection-tags-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.quote-selection-tags-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.quote-selection-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.quote-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  border: 1px solid var(--border-strong);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.quote-tag--muted {
+  color: var(--text-muted);
+  border-style: dashed;
+}
+
+.quote-whatsapp-status {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #14532d;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.quote-whatsapp-status a {
+  color: #15803d;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 .estimator-value {
   font-family: var(--font-display);
   font-size: 1.35rem;
@@ -2068,6 +2200,10 @@ button {
   .hero-cta-group .btn,
   .cta-band-actions .btn {
     flex: 1 1 180px;
+  }
+
+  .quote-selection-controls {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .cta-band-actions {

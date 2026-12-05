@@ -76,6 +76,15 @@ $schemaGraph = [
         ],
     ],
 ];
+$slugToQuoteCategory = [
+    'street-wear' => 'streetwear',
+    'sports-wear' => 'sportswear',
+    'activewear-gymwear' => 'activewear',
+    'fightwear-mma' => 'fightwear',
+    'fashion-wear' => 'fashionwear',
+    'work-wear' => 'workwear',
+];
+$quoteCategory = $slugToQuoteCategory[$categoryData['slug']] ?? 'streetwear';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -248,7 +257,7 @@ $schemaGraph = [
           <a href="https://wa.me/923480074374?text=<?= rawurlencode($categoryData['whatsappText']) ?>" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
             WhatsApp Us Now
           </a>
-          <a href="/#rfq" class="btn btn-primary">
+          <a href="/?category=<?= urlencode($quoteCategory) ?>#rfq-form-container" class="btn btn-primary">
             Get A Quote
           </a>
         </div>
