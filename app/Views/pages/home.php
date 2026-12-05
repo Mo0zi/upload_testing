@@ -650,7 +650,7 @@
             </div>
             <div class="review-video-wrap">
               <iframe
-                src="https://www.youtube.com/embed/-9EIQ7JDTL8?rel=0"
+                src="https://www.youtube.com/embed/GuoHYn_kEak?rel=0"
                 title="Hassh Wears client video review 1"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -662,7 +662,7 @@
                 <h3>Custom Apparel Feedback</h3>
                 <p>Sample accuracy &amp; garment finish</p>
               </div>
-              <a href="https://youtube.com/shorts/-9EIQ7JDTL8?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 1 on YouTube">YouTube &nearr;</a>
+              <a href="https://youtube.com/shorts/GuoHYn_kEak?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 1 on YouTube">YouTube &nearr;</a>
             </div>
           </article>
 
@@ -673,7 +673,7 @@
             </div>
             <div class="review-video-wrap">
               <iframe
-                src="https://www.youtube.com/embed/dDgdQR6euZs?rel=0"
+                src="https://www.youtube.com/embed/CR59ASzwQ7U?rel=0"
                 title="Hassh Wears client video review 2"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -685,7 +685,7 @@
                 <h3>Production &amp; Fit Review</h3>
                 <p>Cut-and-sew consistency at scale</p>
               </div>
-              <a href="https://youtube.com/shorts/dDgdQR6euZs?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 2 on YouTube">YouTube &nearr;</a>
+              <a href="https://youtube.com/shorts/CR59ASzwQ7U?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 2 on YouTube">YouTube &nearr;</a>
             </div>
           </article>
 
@@ -696,7 +696,7 @@
             </div>
             <div class="review-video-wrap">
               <iframe
-                src="https://www.youtube.com/embed/mMjVwkF_wGI?rel=0"
+                src="https://www.youtube.com/embed/9MAopz24_jo?rel=0"
                 title="Hassh Wears client video review 3"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -708,7 +708,7 @@
                 <h3>Brand Delivery Testimonial</h3>
                 <p>Packaging, branding &amp; dispatch</p>
               </div>
-              <a href="https://youtube.com/shorts/mMjVwkF_wGI?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 3 on YouTube">YouTube &nearr;</a>
+              <a href="https://youtube.com/shorts/9MAopz24_jo?feature=share" target="_blank" rel="noopener noreferrer" class="review-yt-link" aria-label="Watch Client Review 3 on YouTube">YouTube &nearr;</a>
             </div>
           </article>
         </div>
